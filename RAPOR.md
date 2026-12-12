@@ -1,6 +1,6 @@
 # PuuStream IPTV Motoru — Güncelleme Raporu
 
-**Tarih:** 11-12-2026 18:32 (TSİ) · **Test bölgesi:** github · **Süre:** 15 dk 5 sn
+**Tarih:** 12-12-2026 12:55 (TSİ) · **Test bölgesi:** github · **Süre:** 12 dk 6 sn
 
 ✅ **Yayınlandı.** Koruma: kontroller geçti
 
@@ -8,18 +8,18 @@
 
 | | |
 |---|---|
-| Sağlam kanal (en az 1 çalışan kaynak) | **846** |
-| Yedek kaynağı olan kanal (≥2 sağlam) | 306 |
-| tr.m3u otomatik bölüm kaydı | 1152 |
-| Test edilen adres | 7793 (derin/FFprobe: 500) |
-| Sonuç | ✅ 3504 sağlam · ⚠️ 55 kararsız · 🚫 941 engelli · ❌ 3293 ölü |
-| Karantinada (bu tur atlandı) | 3137 |
-| Kaynak listesi | 696/792 indirildi |
-| Aday (hafızadan geri çağrılan) | 10930 (214) |
-| Resmî site çözücüleri · JSON veritabanı · kardeş sunucu | 10 · 153 · 149 aday |
-| Türk listesi sayılan kaynak | 394 |
+| Sağlam kanal (en az 1 çalışan kaynak) | **838** |
+| Yedek kaynağı olan kanal (≥2 sağlam) | 317 |
+| tr.m3u otomatik bölüm kaydı | 1155 |
+| Test edilen adres | 4476 (derin/FFprobe: 500) |
+| Sonuç | ✅ 2636 sağlam · ⚠️ 57 kararsız · 🚫 165 engelli · ❌ 1618 ölü |
+| Karantinada (bu tur atlandı) | 2936 |
+| Kaynak listesi | 549/586 indirildi |
+| Aday (hafızadan geri çağrılan) | 7412 (463) |
+| Resmî site çözücüleri · JSON veritabanı · kardeş sunucu | 10 · 156 · 144 aday |
+| Türk listesi sayılan kaynak | 322 |
 | Yabancı olduğu için indirilmeyen dosya | 3686 |
-| Elenen | paid: 7261, banned: 25033, credential: 58680, foreign: 80569 |
+| Elenen | paid: 5207, banned: 16301, credential: 36233, foreign: 50399 |
 
 ## Zırhlı kanallar
 
@@ -29,73 +29,73 @@
 
 ## Gruplara göre sağlam kanallar
 
-- **TR-YEREL:** 215
-- **TR-DİĞER:** 209
-- **TR-HABER:** 91
-- **TR-ULUSAL:** 90
-- **TR-MÜZİK:** 89
-- **TR-ÇOCUK:** 47
-- **TR-SPOR:** 43
-- **TR-BELGESEL:** 32
-- **TR-DİNİ:** 25
-- **TR-SİNEMA:** 5
+- **TR-DİĞER:** 218
+- **TR-YEREL:** 210
+- **TR-ULUSAL:** 91
+- **TR-MÜZİK:** 86
+- **TR-HABER:** 85
+- **TR-ÇOCUK:** 48
+- **TR-SPOR:** 41
+- **TR-BELGESEL:** 29
+- **TR-DİNİ:** 26
+- **TR-SİNEMA:** 4
 
 ## En iyi 20 kanal (puan)
 
 | Kanal | Puan | Sağlam kaynak | Çözünürlük | Açılış |
 |---|---|---|---|---|
 | TRT 1 | 100 | 6 | 1080p | 278 ms |
-| ATV | 100 | 6 | 1080p | 273 ms |
-| Kanal D | 100 | 6 | 1080p | 885 ms |
-| Show TV | 100 | 6 | 1080p | 229 ms |
-| Star TV | 100 | 6 | 1080p | 635 ms |
-| NOW | 100 | 6 | 1080p | 101 ms |
-| TV8 | 100 | 6 | 2160p | 139 ms |
-| Kanal 7 | 100 | 6 | 1080p | 163 ms |
-| Beyaz TV | 100 | 6 | 1080p | 617 ms |
-| 360 | 100 | 6 | 1080p | 262 ms |
-| Teve2 | 100 | 6 | 1080p | 302 ms |
-| TV8,5 | 100 | 6 | 1080p | 272 ms |
-| TV4 | 100 | 6 | 1080p | 174 ms |
-| TRT Türk | 100 | 6 | 1080p | 531 ms |
-| TRT Avaz | 100 | 6 | 1440p | 258 ms |
-| TRT Kurdî | 100 | 6 | 1080p | 762 ms |
-| TRT Arabi | 100 | 6 | 1080p | 443 ms |
-| Show Max | 100 | 6 | 1080p | 670 ms |
+| ATV | 100 | 6 | 1080p | 308 ms |
+| Kanal D | 100 | 6 | 1080p | 550 ms |
+| Show TV | 100 | 6 | 1080p | 133 ms |
+| Star TV | 100 | 6 | 1080p | 475 ms |
+| NOW | 100 | 6 | 1080p | 332 ms |
+| TV8 | 100 | 6 | 2160p | 280 ms |
+| Kanal 7 | 100 | 6 | 1080p | 134 ms |
+| Beyaz TV | 100 | 6 | 1080p | 676 ms |
+| 360 | 100 | 6 | 1080p | 176 ms |
+| Teve2 | 100 | 6 | 1080p | 136 ms |
+| TV8,5 | 100 | 6 | 1080p | 281 ms |
+| TV4 | 100 | 6 | 1080p | 275 ms |
+| TRT Türk | 100 | 6 | 1080p | 740 ms |
+| TRT Avaz | 100 | 6 | 1080p | 603 ms |
+| TRT Kurdî | 100 | 6 | 1080p | 280 ms |
+| TRT Arabi | 100 | 6 | 1080p | 59 ms |
+| Show Max | 100 | 6 | 1080p | 746 ms |
 | Show Türk | 100 | 6 | 1080p | 442 ms |
-| Kanal 7 Avrupa | 100 | 6 | 1080p | 589 ms |
+| Kanal 7 Avrupa | 100 | 6 | 1080p | 583 ms |
 
 ## En verimli kaynaklar
 
-- 892 sağlam · `https://raw.githubusercontent.com/nomas67/my-hls-video/HEAD/baharsiafiz8.m3u8`
-- 253 sağlam · `https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u`
-- 130 sağlam · `https://raw.githubusercontent.com/omerdenizhan/IPTV-M3U/main/m3u/turkiye-iptv-org.m3u`
-- 121 sağlam · `https://raw.githubusercontent.com/LaurenceBarness/turkce-iptv-listesi-2/main/242319.m3u`
+- 265 sağlam · `https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u`
+- 133 sağlam · `https://raw.githubusercontent.com/LaurenceBarness/turkce-iptv-listesi-2/main/242319.m3u`
+- 129 sağlam · `https://raw.githubusercontent.com/omerdenizhan/IPTV-M3U/main/m3u/turkiye-iptv-org.m3u`
 - 107 sağlam · `https://raw.githubusercontent.com/iptvmate/iptvchannels/HEAD/iptvmate.net_206.m3u8`
 - 90 sağlam · `https://raw.githubusercontent.com/raalbatros/iptv/HEAD/176.m3u`
 - 87 sağlam · `https://raw.githubusercontent.com/iptvmate/iptvchannels/HEAD/iptvmate.net_81.m3u8`
+- 86 sağlam · `https://raw.githubusercontent.com/iptvmate/iptvchannels/HEAD/iptvmate.net_482.m3u8`
+- 85 sağlam · `https://raw.githubusercontent.com/iptvmate/iptvchannels/HEAD/iptvmate.net_487.m3u8`
 - 85 sağlam · `https://raw.githubusercontent.com/iptvmate/iptvchannels/HEAD/iptvmate.net_304.m3u8`
-- 85 sağlam · `https://raw.githubusercontent.com/iptvmate/iptvchannels/HEAD/iptvmate.net_241.m3u8`
-- 85 sağlam · `https://raw.githubusercontent.com/iptvmate/iptvchannels/HEAD/iptvmate.net_543.m3u8`
-- 85 sağlam · `https://raw.githubusercontent.com/iptvmate/iptvchannels/HEAD/iptvmate.net_200.m3u8`
+- 85 sağlam · `https://raw.githubusercontent.com/iptvmate/iptvchannels/HEAD/iptvmate.net_521.m3u8`
 - 85 sağlam · `https://raw.githubusercontent.com/iptvmate/iptvchannels/HEAD/iptvmate.net_399.m3u8`
 - 79 sağlam · `https://raw.githubusercontent.com/iptvmate/iptvchannels/HEAD/iptvmate.net_79.m3u8`
 - 74 sağlam · `https://raw.githubusercontent.com/iptvmate/iptvchannels/HEAD/iptvmate.net_144.m3u8`
 - 69 sağlam · `https://raw.githubusercontent.com/iptvmate/iptvchannels/HEAD/iptvmate.net_107.m3u8`
+- 68 sağlam · `https://raw.githubusercontent.com/iptvmate/iptvchannels/HEAD/iptvmate.net_243.m3u8`
 
 ## Ölü/engelli nedenleri
 
-- http 404: 1613
-- http 403: 804
-- connect: 709
-- timeout: 331
-- radio: 320
-- too little data: 101
-- http 401: 100
-- not media: 53
-- http 500: 25
-- http 421: 24
-- segment http 401: 23
-- vod: 18
+- connect: 594
+- http 404: 456
+- timeout: 214
+- radio: 195
+- http 403: 140
+- not media: 47
+- http 421: 28
+- http 500: 22
+- vod: 14
+- http 401: 13
+- http 520: 13
+- segment http 401: 7
 
 _iptv-org ile zenginleştirilen kanal: 98_
