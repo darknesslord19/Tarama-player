@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-26T13:28:52Z",
+ "updated": "2026-12-26T22:08:57Z",
  "sources": {
   "https://raw.githubusercontent.com/iptv-org/iptv/master/streams/tr.m3u": {
-   "runs": 103,
-   "fetch_ok": 102,
+   "runs": 104,
+   "fetch_ok": 103,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -13,21 +13,21 @@
     8,
     8,
     8,
-    8,
     9,
     8,
     9,
     8,
     8,
+    7,
     7
    ],
    "kind": "curated",
-   "last_run": 1798291355
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/arslanavdo355-sys/Benim-iptv/main/tr-de-ku.m3u": {
-   "runs": 103,
+   "runs": 104,
    "fetch_ok": 7,
-   "fails_row": 96,
+   "fails_row": 97,
    "zero_row": 0,
    "q_until": 0,
    "found": 571,
@@ -42,7 +42,7 @@
     3
    ],
    "kind": "manual",
-   "last_run": 1798291355
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/arslanavdo355-sys/Benim-iptv/main/tr-de-ku-hd.m3u": {
    "runs": 7,
@@ -81,15 +81,14 @@
    "last_run": 1797410576
   },
   "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
    "found": 451,
-   "alive": 245,
+   "alive": 251,
    "alive_hist": [
-    295,
     277,
     277,
     280,
@@ -98,10 +97,11 @@
     251,
     249,
     252,
-    245
+    245,
+    251
    ],
    "kind": "manual",
-   "last_run": 1798291355
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u8": {
    "runs": 74,
@@ -116,8 +116,8 @@
    "last_run": 1797410576
   },
   "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/top50.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -133,7 +133,7 @@
     1
    ],
    "kind": "manual",
-   "last_run": 1798291355
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/top50.m3u8": {
    "runs": 74,
@@ -148,13 +148,13 @@
    "last_run": 1797410576
   },
   "https://raw.githubusercontent.com/alpayaydemir-ui/tv-kanal-listesi/main/turkiye-ucretsiz.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
-   "found": 159,
-   "alive": 7,
+   "found": 161,
+   "alive": 6,
    "alive_hist": [
     7,
     7,
@@ -165,14 +165,14 @@
     7,
     7,
     7,
-    7
+    6
    ],
    "kind": "manual",
-   "last_run": 1798291355
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/Hamsidenoyunlar/Turkiye-IPTV/main/Turkiye_Duzenli_IPTV_Kasim_2026.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -181,8 +181,8 @@
    "alive_hist": [
     3,
     3,
-    3,
     2,
+    3,
     3,
     3,
     3,
@@ -191,7 +191,7 @@
     3
    ],
    "kind": "manual",
-   "last_run": 1798291355
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/ilyswch/IPTV-TR/main/atv.m3u8": {
    "runs": 75,
@@ -230,8 +230,8 @@
    "last_run": 1797455600
   },
   "https://raw.githubusercontent.com/omerdenizhan/IPTV-M3U/main/m3u/turkiye.m3u": {
-   "runs": 102,
-   "fetch_ok": 102,
+   "runs": 103,
+   "fetch_ok": 103,
    "fails_row": 0,
    "zero_row": 58,
    "q_until": 1794604463,
@@ -250,18 +250,17 @@
     0
    ],
    "kind": "manual",
-   "last_run": 1798291355
+   "last_run": 1798322507
   },
   "https://raw.githubusercontent.com/omerdenizhan/IPTV-M3U/main/m3u/turkiye-iptv-org.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
    "found": 288,
-   "alive": 126,
+   "alive": 128,
    "alive_hist": [
-    128,
     129,
     125,
     127,
@@ -270,14 +269,15 @@
     127,
     127,
     127,
-    126
+    126,
+    128
    ],
    "kind": "manual",
-   "last_run": 1798291355
+   "last_run": 1798322507
   },
   "https://raw.githubusercontent.com/eakcabag/canli-tv/main/spor.m3u": {
-   "runs": 103,
-   "fetch_ok": 102,
+   "runs": 104,
+   "fetch_ok": 103,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -286,21 +286,21 @@
    "alive_hist": [
     2,
     2,
-    2,
     3,
     2,
     3,
     2,
     2,
     3,
+    2,
     2
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/eakcabag/canli-tv/main/tv.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -311,11 +311,11 @@
     14
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/eakcabag/canli-tv/main/ulusal.m3u": {
-   "runs": 103,
-   "fetch_ok": 102,
+   "runs": 104,
+   "fetch_ok": 103,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -326,15 +326,15 @@
     13,
     13,
     13,
-    13,
     14,
     11,
+    13,
     13,
     13,
     13
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/tpm404/tek-cati-tv/main/channels.m3u": {
    "runs": 15,
@@ -42933,8 +42933,8 @@
    "last_run": 1794331308
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/all.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -42947,11 +42947,11 @@
     3
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/animation.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -42959,11 +42959,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/animation_hd.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -42971,11 +42971,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/animation_sd.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -42983,11 +42983,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/business.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -42995,11 +42995,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/business_hd.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -43007,23 +43007,23 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/business_sd.m3u": {
-   "runs": 103,
+   "runs": 104,
    "fetch_ok": 76,
-   "fails_row": 27,
+   "fails_row": 28,
    "zero_row": 0,
    "q_until": 0,
    "found": 1,
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/culture.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -43031,11 +43031,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/culture_hd.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -43043,11 +43043,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/culture_sd.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -43055,11 +43055,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/documentary.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -43067,11 +43067,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/documentary_hd.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -43079,23 +43079,23 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/documentary_sd.m3u": {
-   "runs": 103,
+   "runs": 104,
    "fetch_ok": 42,
-   "fails_row": 61,
+   "fails_row": 62,
    "zero_row": 0,
    "q_until": 0,
    "found": 2,
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/education.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -43103,11 +43103,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/education_hd.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -43115,11 +43115,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/education_sd.m3u": {
-   "runs": 103,
-   "fetch_ok": 102,
+   "runs": 104,
+   "fetch_ok": 103,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -43127,11 +43127,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/entertainment.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -43139,11 +43139,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/entertainment_hd.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -43151,11 +43151,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/entertainment_sd.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -43163,11 +43163,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/general.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -43175,11 +43175,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/general_hd.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -43187,11 +43187,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/general_sd.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -43199,11 +43199,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/hd.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -43211,11 +43211,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/kids.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -43223,11 +43223,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/kids_hd.m3u": {
-   "runs": 103,
-   "fetch_ok": 102,
+   "runs": 104,
+   "fetch_ok": 103,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -43235,11 +43235,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/kids_sd.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -43247,11 +43247,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/lifestyle.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -43259,11 +43259,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/lifestyle_hd.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -43271,19 +43271,19 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/lifestyle_sd.m3u": {
-   "runs": 103,
+   "runs": 104,
    "fetch_ok": 0,
-   "fails_row": 103,
+   "fails_row": 104,
    "zero_row": 0,
    "q_until": 0,
    "found": 0,
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/movies.m3u": {
    "runs": 2,
@@ -43322,8 +43322,8 @@
    "last_run": 1794335156
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/music.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -43331,11 +43331,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/music_hd.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -43343,11 +43343,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/music_sd.m3u": {
-   "runs": 103,
-   "fetch_ok": 102,
+   "runs": 104,
+   "fetch_ok": 103,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -43355,22 +43355,10 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/news.m3u": {
-   "runs": 103,
-   "fetch_ok": 102,
-   "fails_row": 0,
-   "zero_row": 0,
-   "q_until": 0,
-   "found": 23,
-   "alive": 0,
-   "alive_hist": [],
-   "kind": "auto",
-   "last_run": 1798291356
-  },
-  "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/news_hd.m3u": {
-   "runs": 103,
+   "runs": 104,
    "fetch_ok": 103,
    "fails_row": 0,
    "zero_row": 0,
@@ -43379,23 +43367,35 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
+  },
+  "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/news_hd.m3u": {
+   "runs": 104,
+   "fetch_ok": 104,
+   "fails_row": 0,
+   "zero_row": 0,
+   "q_until": 0,
+   "found": 23,
+   "alive": 0,
+   "alive_hist": [],
+   "kind": "auto",
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/news_sd.m3u": {
-   "runs": 102,
+   "runs": 103,
    "fetch_ok": 75,
-   "fails_row": 27,
+   "fails_row": 28,
    "zero_row": 0,
    "q_until": 0,
    "found": 1,
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/outdoor.m3u": {
-   "runs": 102,
-   "fetch_ok": 102,
+   "runs": 103,
+   "fetch_ok": 103,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -43403,11 +43403,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/outdoor_hd.m3u": {
-   "runs": 102,
-   "fetch_ok": 102,
+   "runs": 103,
+   "fetch_ok": 103,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -43415,7 +43415,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/outdoor_sd.m3u": {
    "runs": 1,
@@ -43550,8 +43550,8 @@
    "last_run": 1794331309
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/sports.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -43559,11 +43559,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/sports_hd.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -43571,11 +43571,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/sports_sd.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -43583,7 +43583,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/main/playlists/tur/travel.m3u": {
    "runs": 1,
@@ -47842,8 +47842,8 @@
    "last_run": 1794331312
   },
   "https://raw.githubusercontent.com/FeridunN12/ibo-iptv-playlist/main/combined.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -47851,11 +47851,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/FeridunN12/ibo-iptv-playlist/main/docs/combined.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -47863,7 +47863,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/McRizzz/German-Turkish-iptv-playlist/main/german-turkish-channels.m3u": {
    "runs": 84,
@@ -47929,8 +47929,8 @@
    "last_run": 1798093234
   },
   "https://raw.githubusercontent.com/K3rimoff/IPTV/main/Tur.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -47939,8 +47939,8 @@
    "alive_hist": [
     3,
     3,
-    3,
     2,
+    3,
     3,
     3,
     3,
@@ -47949,11 +47949,11 @@
     3
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/YananHelena/iptvson/main/playlist.m3u": {
-   "runs": 103,
-   "fetch_ok": 103,
+   "runs": 104,
+   "fetch_ok": 104,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -47961,7 +47961,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/merabamayk/turkey-iptv/main/turkey.m3u": {
    "runs": 84,
@@ -49164,8 +49164,8 @@
    "last_run": 1797867714
   },
   "https://raw.githubusercontent.com/lensphotostudio/turk-iptv/main/kanallar.m3u": {
-   "runs": 102,
-   "fetch_ok": 101,
+   "runs": 103,
+   "fetch_ok": 102,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -49184,11 +49184,11 @@
     7
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/lensphotostudio/turk-iptv/main/filmler.m3u": {
-   "runs": 102,
-   "fetch_ok": 102,
+   "runs": 103,
+   "fetch_ok": 103,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -49196,18 +49196,17 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/qazim/IPTV/main/tr.m3u": {
-   "runs": 102,
-   "fetch_ok": 102,
+   "runs": 103,
+   "fetch_ok": 103,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
    "found": 29,
    "alive": 7,
    "alive_hist": [
-    9,
     7,
     10,
     7,
@@ -49216,24 +49215,25 @@
     7,
     6,
     7,
+    7,
     7
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/qazim/IPTV/main/canlitv.m3u": {
    "runs": 49,
    "fetch_ok": 45,
    "fails_row": 4,
    "zero_row": 0,
-   "q_until": 1798550931,
+   "q_until": 1798582136,
    "found": 10,
    "alive": 2,
    "alive_hist": [
     2,
     2,
-    2,
     1,
+    2,
     2,
     2,
     2,
@@ -49245,8 +49245,8 @@
    "last_run": 1795938017
   },
   "https://raw.githubusercontent.com/qazim/IPTV/main/TurkAzeri.m3u": {
-   "runs": 102,
-   "fetch_ok": 102,
+   "runs": 103,
+   "fetch_ok": 103,
    "fails_row": 0,
    "zero_row": 1,
    "q_until": 0,
@@ -49256,11 +49256,11 @@
     0
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/qazim/IPTV/main/all_channels.m3u": {
-   "runs": 86,
-   "fetch_ok": 86,
+   "runs": 87,
+   "fetch_ok": 87,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 1796074541,
@@ -49279,11 +49279,11 @@
     3
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/qazim/IPTV/main/region.m3u": {
-   "runs": 102,
-   "fetch_ok": 101,
+   "runs": 103,
+   "fetch_ok": 102,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -49291,18 +49291,17 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/Yusufdkci/iptv/main/liste.m3u": {
-   "runs": 84,
-   "fetch_ok": 84,
+   "runs": 85,
+   "fetch_ok": 85,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
    "found": 989,
-   "alive": 41,
+   "alive": 42,
    "alive_hist": [
-    40,
     30,
     47,
     44,
@@ -49311,10 +49310,11 @@
     38,
     32,
     33,
-    41
+    41,
+    42
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Canli/main/tr.m3u": {
    "runs": 1,
@@ -49391,8 +49391,8 @@
    "last_run": 1795729397
   },
   "https://raw.githubusercontent.com/JulioCesarXY/EPG-TracePlus/main/canais_trace.m3u": {
-   "runs": 102,
-   "fetch_ok": 101,
+   "runs": 103,
+   "fetch_ok": 102,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -49402,11 +49402,11 @@
     26
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/Jorji49/streamtop/main/tests/fixtures/hls_aes128.m3u8": {
-   "runs": 102,
-   "fetch_ok": 102,
+   "runs": 103,
+   "fetch_ok": 103,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -49414,23 +49414,23 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/Jorji49/streamtop/main/tests/fixtures/hls_master.m3u8": {
-   "runs": 102,
+   "runs": 103,
    "fetch_ok": 0,
-   "fails_row": 102,
+   "fails_row": 103,
    "zero_row": 0,
    "q_until": 0,
    "found": 0,
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/Jorji49/streamtop/main/tests/fixtures/hls_media.m3u8": {
-   "runs": 102,
-   "fetch_ok": 102,
+   "runs": 103,
+   "fetch_ok": 103,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -49438,11 +49438,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/Jorji49/streamtop/main/tests/fixtures/iptv_channels.m3u": {
-   "runs": 102,
-   "fetch_ok": 102,
+   "runs": 103,
+   "fetch_ok": 103,
    "fails_row": 0,
    "zero_row": 1,
    "q_until": 0,
@@ -49452,11 +49452,11 @@
     0
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/Jorji49/streamtop/main/tests/fixtures/ll_hls_media.m3u8": {
-   "runs": 102,
-   "fetch_ok": 102,
+   "runs": 103,
+   "fetch_ok": 103,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -49464,11 +49464,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/stagh345/iptv-az-tr-ru/main/docs/index.m3u": {
-   "runs": 102,
-   "fetch_ok": 102,
+   "runs": 103,
+   "fetch_ok": 103,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -49480,18 +49480,18 @@
     16,
     16,
     16,
-    16,
     17,
     17,
     17,
+    18,
     18
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/stagh345/iptv-az-tr-ru/main/docs/index.m3u8": {
-   "runs": 102,
-   "fetch_ok": 102,
+   "runs": 103,
+   "fetch_ok": 103,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -49499,11 +49499,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/stagh345/iptv-az-tr-ru/main/docs/test.m3u8": {
-   "runs": 102,
-   "fetch_ok": 102,
+   "runs": 103,
+   "fetch_ok": 103,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -49511,7 +49511,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/armendzekjiri/TronIPTV-Mac/feat/macos-app/docs/demo-playlist.m3u": {
    "runs": 61,
@@ -49551,8 +49551,8 @@
    "last_run": 1798179581
   },
   "https://raw.githubusercontent.com/RzaNagizade/az-tr-iptv/main/custom.m3u": {
-   "runs": 102,
-   "fetch_ok": 102,
+   "runs": 103,
+   "fetch_ok": 103,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -49560,7 +49560,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/Black-024/Transmisor-IPTV-ESP32/main/data/playlist.m3u": {
    "runs": 34,
@@ -50096,10 +50096,10 @@
     3,
     3,
     3,
-    3,
     4,
     4,
     6,
+    5,
     5,
     5,
     5
@@ -50143,8 +50143,8 @@
    "last_run": 1798291356
   },
   "https://raw.githubusercontent.com/levi-45/iptvstream/HEAD/az.m3u": {
-   "runs": 20,
-   "fetch_ok": 20,
+   "runs": 21,
+   "fetch_ok": 21,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -50152,7 +50152,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798121470
+   "last_run": 1798322511
   },
   "https://raw.githubusercontent.com/kadirsener1/CanliTvListe/HEAD/trgoals.m3u": {
    "runs": 4,
@@ -50249,8 +50249,8 @@
    "last_run": 1798291357
   },
   "https://raw.githubusercontent.com/nthack/IPTVM3U/HEAD/All.m3u": {
-   "runs": 20,
-   "fetch_ok": 20,
+   "runs": 21,
+   "fetch_ok": 21,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -50258,7 +50258,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798121471
+   "last_run": 1798322511
   },
   "https://raw.githubusercontent.com/knxwille/FilmTv/HEAD/spor.m3u": {
    "runs": 13,
@@ -50412,8 +50412,8 @@
    "last_run": 1798291357
   },
   "https://raw.githubusercontent.com/michaz1988/michaz1988.github.io/HEAD/tv2.m3u": {
-   "runs": 18,
-   "fetch_ok": 18,
+   "runs": 19,
+   "fetch_ok": 19,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -50421,7 +50421,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798121470
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/JokerScriptsTon/JokerScriptsTONs/HEAD/spor.m3u": {
    "runs": 14,
@@ -50518,8 +50518,8 @@
    "last_run": 1796543159
   },
   "https://raw.githubusercontent.com/michaz1988/michaz1988.github.io/HEAD/tv.m3u": {
-   "runs": 20,
-   "fetch_ok": 20,
+   "runs": 21,
+   "fetch_ok": 21,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -50527,11 +50527,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798121471
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/ph03y3nk/dentovi/HEAD/cek.m3u": {
-   "runs": 20,
-   "fetch_ok": 20,
+   "runs": 21,
+   "fetch_ok": 21,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -50539,14 +50539,14 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798121474
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/kadirsener1/CanliTvListe/HEAD/1.m3u": {
-   "runs": 29,
-   "fetch_ok": 29,
+   "runs": 30,
+   "fetch_ok": 30,
    "fails_row": 0,
-   "zero_row": 10,
-   "q_until": 1797975564,
+   "zero_row": 11,
+   "q_until": 1798582136,
    "found": 31,
    "alive": 0,
    "alive_hist": [
@@ -50562,7 +50562,7 @@
     0
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322511
   },
   "https://raw.githubusercontent.com/gambler65/kongresi1908/HEAD/medo5.m3u": {
    "runs": 61,
@@ -50601,15 +50601,14 @@
    "last_run": 1798291358
   },
   "https://raw.githubusercontent.com/0xymg/iptv/HEAD/list.m3u": {
-   "runs": 70,
-   "fetch_ok": 70,
+   "runs": 71,
+   "fetch_ok": 71,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
    "found": 13,
-   "alive": 3,
+   "alive": 6,
    "alive_hist": [
-    6,
     5,
     6,
     6,
@@ -50618,10 +50617,11 @@
     6,
     5,
     2,
-    3
+    3,
+    6
    ],
    "kind": "auto",
-   "last_run": 1798291357
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/raalbatros/iptv/HEAD/live.m3u": {
    "runs": 18,
@@ -50703,8 +50703,8 @@
    "last_run": 1798291358
   },
   "https://raw.githubusercontent.com/levi-45/iptvstream/HEAD/hn.m3u": {
-   "runs": 20,
-   "fetch_ok": 20,
+   "runs": 21,
+   "fetch_ok": 21,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -50712,7 +50712,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798121470
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/gambler65/kongresi1908/HEAD/neo.m3u": {
    "runs": 34,
@@ -50866,12 +50866,12 @@
     68,
     68,
     68,
-    68,
     69,
     68,
     68,
     68,
     69,
+    68,
     68
    ],
    "kind": "auto",
@@ -50886,7 +50886,6 @@
    "found": 268,
    "alive": 7,
    "alive_hist": [
-    18,
     28,
     28,
     33,
@@ -50895,6 +50894,7 @@
     22,
     22,
     8,
+    7,
     7
    ],
    "kind": "auto",
@@ -51117,7 +51117,6 @@
    "found": 204,
    "alive": 1,
    "alive_hist": [
-    1,
     3,
     1,
     3,
@@ -51126,6 +51125,7 @@
     4,
     4,
     3,
+    1,
     1
    ],
    "kind": "auto",
@@ -51251,7 +51251,7 @@
     13,
     13,
     13,
-    13,
+    15,
     15,
     15
    ],
@@ -51290,7 +51290,6 @@
    "found": 47,
    "alive": 27,
    "alive_hist": [
-    38,
     40,
     40,
     38,
@@ -51299,6 +51298,7 @@
     27,
     27,
     40,
+    27,
     27
    ],
    "kind": "auto",
@@ -51317,8 +51317,8 @@
    "last_run": 1797410578
   },
   "https://raw.githubusercontent.com/kodlama155-ctrl/tv/main/u.m3u": {
-   "runs": 98,
-   "fetch_ok": 98,
+   "runs": 99,
+   "fetch_ok": 99,
    "fails_row": 0,
    "zero_row": 4,
    "q_until": 0,
@@ -51337,11 +51337,11 @@
     0
    ],
    "kind": "manual",
-   "last_run": 1798291355
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/kodlama155-ctrl/tv/main/turkuvaz_discovered.m3u": {
-   "runs": 98,
-   "fetch_ok": 98,
+   "runs": 99,
+   "fetch_ok": 99,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -51350,28 +51350,27 @@
    "alive_hist": [
     42,
     42,
-    42,
     43,
     43,
     43,
     44,
     44,
     44,
+    45,
     45
    ],
    "kind": "manual",
-   "last_run": 1798291355
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/kodlama155-ctrl/tv/main/tr.m3u": {
-   "runs": 98,
-   "fetch_ok": 98,
+   "runs": 99,
+   "fetch_ok": 99,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
-   "found": 159,
+   "found": 156,
    "alive": 47,
    "alive_hist": [
-    54,
     51,
     52,
     51,
@@ -51380,23 +51379,24 @@
     49,
     46,
     47,
+    47,
     47
    ],
    "kind": "manual",
-   "last_run": 1798291355
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/kodlama155-ctrl/tv/main/r.m3u": {
-   "runs": 98,
-   "fetch_ok": 98,
+   "runs": 99,
+   "fetch_ok": 99,
    "fails_row": 0,
-   "zero_row": 7,
+   "zero_row": 8,
    "q_until": 0,
    "found": 20,
    "alive": 0,
    "alive_hist": [
     1,
     1,
-    1,
+    0,
     0,
     0,
     0,
@@ -51406,18 +51406,17 @@
     0
    ],
    "kind": "manual",
-   "last_run": 1798291355
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/kodlama155-ctrl/tv/main/priority_sources.m3u": {
-   "runs": 98,
-   "fetch_ok": 98,
+   "runs": 99,
+   "fetch_ok": 99,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
    "found": 79,
    "alive": 5,
    "alive_hist": [
-    6,
     5,
     7,
     7,
@@ -51426,14 +51425,15 @@
     6,
     5,
     7,
+    5,
     5
    ],
    "kind": "manual",
-   "last_run": 1798291355
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/kodlama155-ctrl/tv/main/official_discovered.m3u": {
-   "runs": 98,
-   "fetch_ok": 98,
+   "runs": 99,
+   "fetch_ok": 99,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -51452,18 +51452,17 @@
     1
    ],
    "kind": "manual",
-   "last_run": 1798291355
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/kodlama155-ctrl/tv/main/discovered.m3u": {
-   "runs": 98,
-   "fetch_ok": 98,
+   "runs": 99,
+   "fetch_ok": 99,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
    "found": 277,
    "alive": 35,
    "alive_hist": [
-    47,
     46,
     46,
     68,
@@ -51472,14 +51471,15 @@
     40,
     38,
     37,
+    35,
     35
    ],
    "kind": "manual",
-   "last_run": 1798291355
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/kodlama155-ctrl/tv/main/all.m3u": {
-   "runs": 98,
-   "fetch_ok": 98,
+   "runs": 99,
+   "fetch_ok": 99,
    "fails_row": 0,
    "zero_row": 2,
    "q_until": 0,
@@ -51498,19 +51498,18 @@
     0
    ],
    "kind": "manual",
-   "last_run": 1798291355
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/iptv-turk-tr/iptv/main/list.m3u": {
-   "runs": 98,
-   "fetch_ok": 98,
+   "runs": 99,
+   "fetch_ok": 99,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
    "found": 181,
-   "alive": 14,
+   "alive": 16,
    "alive_hist": [
     14,
-    14,
     13,
     13,
     12,
@@ -51518,14 +51517,15 @@
     14,
     13,
     13,
-    14
+    14,
+    16
    ],
    "kind": "manual",
-   "last_run": 1798291355
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/iptv-turk-tr/iptv/main/playlists/ulusal.m3u": {
-   "runs": 98,
-   "fetch_ok": 98,
+   "runs": 99,
+   "fetch_ok": 99,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -51533,7 +51533,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "manual",
-   "last_run": 1798291355
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/UzunMuhalefet/Legal-IPTV/HEAD/lists/video/sources/www-trt1-com-tr/arsiv/baba-candir.m3u": {
    "runs": 17,
@@ -51896,15 +51896,14 @@
    "last_run": 1797572093
   },
   "https://onureroz.com/indirmeler/turk/index.m3u": {
-   "runs": 95,
+   "runs": 96,
    "fetch_ok": 82,
-   "fails_row": 0,
+   "fails_row": 1,
    "zero_row": 0,
    "q_until": 0,
    "found": 542,
-   "alive": 41,
+   "alive": 24,
    "alive_hist": [
-    62,
     39,
     37,
     25,
@@ -51913,15 +51912,16 @@
     42,
     39,
     40,
-    41
+    41,
+    24
    ],
    "kind": "curated",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://onureroz.com/indirmeler/turk/tv2.m3u": {
-   "runs": 95,
+   "runs": 96,
    "fetch_ok": 82,
-   "fails_row": 0,
+   "fails_row": 1,
    "zero_row": 36,
    "q_until": 0,
    "found": 87,
@@ -51939,7 +51939,7 @@
     0
    ],
    "kind": "curated",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/Rafail1082GitHUB/rafail1982.ru/HEAD/2716.m3u8": {
    "runs": 31,
@@ -51962,7 +51962,6 @@
    "found": 43,
    "alive": 2,
    "alive_hist": [
-    3,
     6,
     6,
     4,
@@ -51971,6 +51970,7 @@
     7,
     7,
     12,
+    2,
     2
    ],
    "kind": "auto",
@@ -52079,11 +52079,11 @@
    "found": 105,
    "alive": 40,
    "alive_hist": [
-    85,
     40,
     40,
     40,
     85,
+    40,
     40,
     40,
     40,
@@ -52177,8 +52177,8 @@
     40,
     40,
     40,
-    40,
     85,
+    40,
     40,
     40,
     40,
@@ -52298,8 +52298,8 @@
     45,
     45,
     45,
-    45,
     46,
+    45,
     45,
     45,
     45,
@@ -52626,13 +52626,13 @@
    "alive_hist": [
     1,
     1,
-    1,
     15,
     9,
     9,
     9,
     9,
     11,
+    2,
     2
    ],
    "kind": "auto",
@@ -52759,7 +52759,7 @@
    "found": 42,
    "alive": 1,
    "alive_hist": [
-    2,
+    1,
     1,
     1,
     1,
@@ -53100,7 +53100,6 @@
    "found": 82,
    "alive": 2,
    "alive_hist": [
-    4,
     5,
     4,
     3,
@@ -53109,6 +53108,7 @@
     2,
     3,
     4,
+    2,
     2
    ],
    "kind": "auto",
@@ -53181,7 +53181,6 @@
    "found": 157,
    "alive": 2,
    "alive_hist": [
-    7,
     4,
     5,
     5,
@@ -53189,6 +53188,7 @@
     4,
     4,
     3,
+    2,
     2,
     2
    ],
@@ -53299,7 +53299,6 @@
    "found": 100,
    "alive": 13,
    "alive_hist": [
-    19,
     14,
     15,
     5,
@@ -53308,6 +53307,7 @@
     2,
     2,
     4,
+    13,
     13
    ],
    "kind": "auto",
@@ -53393,7 +53393,6 @@
    "found": 7,
    "alive": 2,
    "alive_hist": [
-    2,
     1,
     2,
     2,
@@ -53401,6 +53400,7 @@
     2,
     2,
     1,
+    2,
     2,
     2
    ],
@@ -53585,7 +53585,6 @@
    "found": 54,
    "alive": 15,
    "alive_hist": [
-    16,
     13,
     13,
     12,
@@ -53594,6 +53593,7 @@
     13,
     13,
     16,
+    15,
     15
    ],
    "kind": "auto",
@@ -53937,12 +53937,12 @@
    "alive_hist": [
     1,
     1,
-    1,
     0,
     2,
     2,
     2,
     2,
+    1,
     1,
     1
    ],
@@ -54312,8 +54312,8 @@
     40,
     40,
     40,
-    40,
     85,
+    40,
     40,
     40,
     40,
@@ -54373,8 +54373,8 @@
     2,
     2,
     2,
-    2,
     0,
+    2,
     2,
     2
    ],
@@ -54648,7 +54648,6 @@
    "alive": 24,
    "alive_hist": [
     24,
-    24,
     23,
     24,
     24,
@@ -54656,6 +54655,7 @@
     24,
     23,
     23,
+    24,
     24
    ],
    "kind": "auto",
@@ -54835,12 +54835,12 @@
     42,
     42,
     42,
-    42,
     70,
     46,
     46,
     46,
     36,
+    42,
     42
    ],
    "kind": "auto",
@@ -55100,7 +55100,6 @@
    "found": 817,
    "alive": 4,
    "alive_hist": [
-    11,
     8,
     7,
     10,
@@ -55108,6 +55107,7 @@
     8,
     7,
     6,
+    4,
     4,
     4
    ],
@@ -55211,11 +55211,11 @@
     1,
     1,
     1,
+    2,
+    2,
+    2,
+    2,
     1,
-    2,
-    2,
-    2,
-    2,
     1,
     1
    ],
@@ -55740,10 +55740,10 @@
    "alive": 6,
    "alive_hist": [
     6,
-    6,
     0,
     4,
     4,
+    6,
     6,
     6,
     6,
@@ -56243,8 +56243,8 @@
     8,
     8,
     8,
-    8,
     17,
+    15,
     15
    ],
    "kind": "auto",
@@ -56262,8 +56262,8 @@
     63,
     63,
     63,
-    63,
     68,
+    63,
     63,
     63,
     63,
@@ -56769,7 +56769,6 @@
    "found": 21,
    "alive": 1,
    "alive_hist": [
-    1,
     0,
     1,
     1,
@@ -56777,6 +56776,7 @@
     1,
     1,
     0,
+    1,
     1,
     1
    ],
@@ -56792,10 +56792,10 @@
    "found": 142,
    "alive": 1,
    "alive_hist": [
-    86,
     41,
     41,
     41,
+    1,
     1,
     1,
     1,
@@ -56906,8 +56906,8 @@
     73,
     73,
     73,
-    73,
     74,
+    73,
     73,
     73,
     73,
@@ -56986,9 +56986,8 @@
    "zero_row": 0,
    "q_until": 0,
    "found": 2514,
-   "alive": 42,
+   "alive": 45,
    "alive_hist": [
-    38,
     35,
     36,
     35,
@@ -56997,7 +56996,8 @@
     38,
     36,
     54,
-    42
+    42,
+    45
    ],
    "kind": "auto",
    "last_run": 1798265294
@@ -57220,9 +57220,8 @@
    "zero_row": 0,
    "q_until": 1795127152,
    "found": 371,
-   "alive": 2,
+   "alive": 1,
    "alive_hist": [
-    1,
     1,
     1,
     1,
@@ -57231,7 +57230,8 @@
     1,
     1,
     1,
-    2
+    2,
+    1
    ],
    "kind": "auto",
    "last_run": 1798291358
@@ -57272,7 +57272,7 @@
     73,
     73,
     73,
-    73,
+    65,
     65,
     65,
     65,
@@ -58019,7 +58019,6 @@
    "found": 188,
    "alive": 17,
    "alive_hist": [
-    21,
     26,
     20,
     25,
@@ -58028,6 +58027,7 @@
     17,
     18,
     16,
+    17,
     17
    ],
    "kind": "auto",
@@ -58089,11 +58089,11 @@
    "found": 105,
    "alive": 40,
    "alive_hist": [
-    85,
     40,
     40,
     40,
     85,
+    40,
     40,
     40,
     40,
@@ -58139,8 +58139,8 @@
     40,
     40,
     40,
-    40,
     85,
+    40,
     40,
     40,
     40,
@@ -58224,9 +58224,8 @@
    "zero_row": 0,
    "q_until": 0,
    "found": 2759,
-   "alive": 9,
+   "alive": 8,
    "alive_hist": [
-    9,
     8,
     9,
     9,
@@ -58235,7 +58234,8 @@
     9,
     8,
     9,
-    9
+    9,
+    8
    ],
    "kind": "auto",
    "last_run": 1798291358
@@ -58358,7 +58358,6 @@
    "found": 46,
    "alive": 5,
    "alive_hist": [
-    8,
     3,
     3,
     2,
@@ -58367,6 +58366,7 @@
     2,
     2,
     3,
+    5,
     5
    ],
    "kind": "auto",
@@ -58394,7 +58394,6 @@
    "alive": 1,
    "alive_hist": [
     2,
-    2,
     1,
     2,
     1,
@@ -58402,6 +58401,7 @@
     2,
     1,
     2,
+    1,
     1
    ],
    "kind": "auto",
@@ -58491,15 +58491,14 @@
    "last_run": 1798153487
   },
   "https://raw.githubusercontent.com/maviing/tr/HEAD/tv.m3u": {
-   "runs": 38,
-   "fetch_ok": 38,
+   "runs": 39,
+   "fetch_ok": 39,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
    "found": 108,
-   "alive": 1,
+   "alive": 13,
    "alive_hist": [
-    4,
     7,
     5,
     5,
@@ -58508,10 +58507,11 @@
     6,
     1,
     1,
-    1
+    1,
+    13
    ],
    "kind": "auto",
-   "last_run": 1798291357
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/ajonx/Ambyar-IPTV/HEAD/Indo.m3u8": {
    "runs": 27,
@@ -58532,9 +58532,8 @@
    "zero_row": 0,
    "q_until": 0,
    "found": 2033,
-   "alive": 17,
+   "alive": 18,
    "alive_hist": [
-    4,
     5,
     4,
     3,
@@ -58543,7 +58542,8 @@
     4,
     5,
     28,
-    17
+    17,
+    18
    ],
    "kind": "auto",
    "last_run": 1798265292
@@ -58621,8 +58621,8 @@
    "last_run": 1798153487
   },
   "https://raw.githubusercontent.com/levi-45/iptvstream/HEAD/tr.m3u": {
-   "runs": 16,
-   "fetch_ok": 16,
+   "runs": 17,
+   "fetch_ok": 17,
    "fails_row": 0,
    "zero_row": 14,
    "q_until": 1798241054,
@@ -58641,7 +58641,7 @@
     0
    ],
    "kind": "auto",
-   "last_run": 1798291357
+   "last_run": 1798322511
   },
   "https://raw.githubusercontent.com/iptvmate/iptvchannels/HEAD/iptvmate.net_316.m3u8": {
    "runs": 23,
@@ -58665,13 +58665,13 @@
    "alive": 3,
    "alive_hist": [
     3,
-    3,
     2,
     3,
     3,
     1,
     1,
     1,
+    3,
     3,
     3
    ],
@@ -59259,8 +59259,8 @@
    "alive_hist": [
     3,
     3,
-    3,
     2,
+    3,
     3,
     3,
     3,
@@ -59351,12 +59351,12 @@
    "alive_hist": [
     1,
     1,
-    1,
     2,
     1,
     1,
     1,
     2,
+    1,
     1,
     1
    ],
@@ -59372,7 +59372,6 @@
    "found": 2,
    "alive": 1,
    "alive_hist": [
-    1,
     0,
     1,
     1,
@@ -59380,6 +59379,7 @@
     1,
     1,
     0,
+    1,
     1,
     1
    ],
@@ -59533,8 +59533,8 @@
     2,
     2,
     2,
-    2,
     3,
+    2,
     2,
     2,
     2,
@@ -59557,11 +59557,11 @@
     0,
     0,
     0,
-    0,
     1,
     1,
     1,
     0,
+    1,
     1
    ],
    "kind": "auto",
@@ -60275,8 +60275,8 @@
    "last_run": 1798121471
   },
   "https://raw.githubusercontent.com/burccelikogludev-gh/turkiye-iptv-playlist/main/ulusal.m3u": {
-   "runs": 93,
-   "fetch_ok": 93,
+   "runs": 94,
+   "fetch_ok": 94,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -60295,7 +60295,7 @@
     1
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/gsls200808/tree-iptv-player/main/test-mpd.m3u": {
    "runs": 59,
@@ -60368,8 +60368,8 @@
    "last_run": 1798291357
   },
   "https://raw.githubusercontent.com/Phoenix89S/IpTV_playlist_2026Ru/HEAD/8.m3u": {
-   "runs": 15,
-   "fetch_ok": 15,
+   "runs": 16,
+   "fetch_ok": 16,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -60388,11 +60388,11 @@
     2
    ],
    "kind": "auto",
-   "last_run": 1798121468
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/ivalenzuela/rokutv/HEAD/p.m3u": {
-   "runs": 15,
-   "fetch_ok": 15,
+   "runs": 16,
+   "fetch_ok": 16,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -60411,7 +60411,7 @@
     1
    ],
    "kind": "auto",
-   "last_run": 1798121472
+   "last_run": 1798322511
   },
   "https://raw.githubusercontent.com/sooneer/soneracar.net/HEAD/old/ip.m3u": {
    "runs": 11,
@@ -60458,18 +60458,18 @@
    "zero_row": 0,
    "q_until": 0,
    "found": 257,
-   "alive": 5,
+   "alive": 4,
    "alive_hist": [
     2,
     2,
     2,
-    2,
     6,
     5,
     6,
     5,
     2,
-    5
+    5,
+    4
    ],
    "kind": "auto",
    "last_run": 1798291358
@@ -60521,8 +60521,8 @@
    "last_run": 1798291357
   },
   "https://raw.githubusercontent.com/Ardiebwi/ardiebwi.github.io/HEAD/stb.m3u": {
-   "runs": 15,
-   "fetch_ok": 15,
+   "runs": 16,
+   "fetch_ok": 16,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -60530,11 +60530,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798121470
+   "last_run": 1798322511
   },
   "https://raw.githubusercontent.com/BahyOsama/dinurunn/HEAD/b1.m3u": {
-   "runs": 15,
-   "fetch_ok": 15,
+   "runs": 16,
+   "fetch_ok": 16,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -60553,7 +60553,7 @@
     1
    ],
    "kind": "auto",
-   "last_run": 1798121468
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/ilkruzn/iptv/HEAD/tr.m3u": {
    "runs": 24,
@@ -60585,9 +60585,8 @@
    "zero_row": 0,
    "q_until": 0,
    "found": 93,
-   "alive": 19,
+   "alive": 6,
    "alive_hist": [
-    5,
     5,
     5,
     5,
@@ -60596,14 +60595,15 @@
     15,
     11,
     5,
-    19
+    19,
+    6
    ],
    "kind": "auto",
    "last_run": 1798291356
   },
   "https://raw.githubusercontent.com/dinmil/KafkaGate/HEAD/tv.m3u": {
-   "runs": 16,
-   "fetch_ok": 16,
+   "runs": 17,
+   "fetch_ok": 17,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -60611,11 +60611,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798121469
+   "last_run": 1798322511
   },
   "https://raw.githubusercontent.com/tu1star/1ptv/HEAD/LA3.m3u": {
-   "runs": 13,
-   "fetch_ok": 13,
+   "runs": 14,
+   "fetch_ok": 14,
    "fails_row": 0,
    "zero_row": 6,
    "q_until": 1796717125,
@@ -60630,7 +60630,7 @@
     0
    ],
    "kind": "auto",
-   "last_run": 1798121473
+   "last_run": 1798322511
   },
   "https://raw.githubusercontent.com/yahmet30/TV/HEAD/TV.m3u": {
    "runs": 25,
@@ -60668,8 +60668,8 @@
    "last_run": 1796755464
   },
   "https://raw.githubusercontent.com/jk2024988/TV2024/HEAD/999.m3u": {
-   "runs": 15,
-   "fetch_ok": 15,
+   "runs": 16,
+   "fetch_ok": 16,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -60677,7 +60677,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798121469
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/patr0nq/link/HEAD/dragon.m3u": {
    "runs": 25,
@@ -60688,7 +60688,6 @@
    "found": 159,
    "alive": 6,
    "alive_hist": [
-    5,
     3,
     4,
     3,
@@ -60697,6 +60696,7 @@
     5,
     5,
     3,
+    6,
     6
    ],
    "kind": "auto",
@@ -60897,27 +60897,27 @@
    "last_run": 1798153485
   },
   "https://raw.githubusercontent.com/BahyOsama/dinurunn/HEAD/vv.m3u": {
-   "runs": 15,
-   "fetch_ok": 15,
+   "runs": 16,
+   "fetch_ok": 16,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
    "found": 704,
    "alive": 1,
    "alive_hist": [
-    1,
     0,
     1,
     0,
     0,
     1,
     0,
+    1,
     1,
     1,
     1
    ],
    "kind": "auto",
-   "last_run": 1798121471
+   "last_run": 1798322511
   },
   "https://raw.githubusercontent.com/jk2024988/TV2024/HEAD/s8.m3u": {
    "runs": 11,
@@ -60949,9 +60949,8 @@
    "zero_row": 0,
    "q_until": 0,
    "found": 158,
-   "alive": 9,
+   "alive": 6,
    "alive_hist": [
-    5,
     5,
     5,
     5,
@@ -60960,14 +60959,15 @@
     12,
     10,
     6,
-    9
+    9,
+    6
    ],
    "kind": "auto",
    "last_run": 1798291357
   },
   "https://raw.githubusercontent.com/molun/molun.github.io/HEAD/zho.m3u": {
-   "runs": 15,
-   "fetch_ok": 15,
+   "runs": 16,
+   "fetch_ok": 16,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -60975,7 +60975,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798121469
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/jk2024988/TV2024/HEAD/tw2.m3u": {
    "runs": 6,
@@ -60997,15 +60997,14 @@
    "last_run": 1798121474
   },
   "https://raw.githubusercontent.com/OlDom/BaltTV/HEAD/Uno.m3u": {
-   "runs": 11,
-   "fetch_ok": 11,
+   "runs": 12,
+   "fetch_ok": 12,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 1797715133,
    "found": 1575,
-   "alive": 34,
+   "alive": 40,
    "alive_hist": [
-    0,
     0,
     0,
     40,
@@ -61014,10 +61013,11 @@
     34,
     34,
     34,
-    34
+    34,
+    40
    ],
    "kind": "auto",
-   "last_run": 1798121474
+   "last_run": 1798322511
   },
   "https://raw.githubusercontent.com/denem12344/TR-TV/HEAD/Converted.m3u": {
    "runs": 22,
@@ -61061,8 +61061,8 @@
    "last_run": 1798121474
   },
   "https://raw.githubusercontent.com/Yusiff0/IPTV-Azerbaycan-ve-Turkiye-kanallari/HEAD/az.m3u": {
-   "runs": 15,
-   "fetch_ok": 15,
+   "runs": 16,
+   "fetch_ok": 16,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -61070,7 +61070,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798121473
+   "last_run": 1798322511
   },
   "https://raw.githubusercontent.com/BahriKahraman/BK/HEAD/BK.m3u": {
    "runs": 25,
@@ -61119,8 +61119,8 @@
    "last_run": 1798291357
   },
   "https://raw.githubusercontent.com/jk2024988/TV2024/HEAD/117.m3u": {
-   "runs": 15,
-   "fetch_ok": 15,
+   "runs": 16,
+   "fetch_ok": 16,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -61128,7 +61128,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798121473
+   "last_run": 1798322511
   },
   "https://raw.githubusercontent.com/forcef5/m3u8/HEAD/phimbo/16/cloak-va-dagger-phan-1-tap-1-pm68800.m3u8": {
    "runs": 7,
@@ -61148,8 +61148,8 @@
    "last_run": 1795245658
   },
   "https://raw.githubusercontent.com/jk2024988/TV2024/HEAD/03.m3u": {
-   "runs": 15,
-   "fetch_ok": 15,
+   "runs": 16,
+   "fetch_ok": 16,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -61157,7 +61157,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798121469
+   "last_run": 1798322511
   },
   "https://raw.githubusercontent.com/hakandemirci12ay/hakan812/HEAD/jettv.m3u": {
    "runs": 25,
@@ -61166,18 +61166,18 @@
    "zero_row": 0,
    "q_until": 0,
    "found": 150,
-   "alive": 2,
+   "alive": 1,
    "alive_hist": [
     1,
     1,
     1,
-    1,
     2,
     2,
     2,
     2,
     1,
-    2
+    2,
+    1
    ],
    "kind": "auto",
    "last_run": 1798291357
@@ -61195,8 +61195,8 @@
    "last_run": 1794694948
   },
   "https://raw.githubusercontent.com/dinmil/KafkaGate/HEAD/tv1.m3u": {
-   "runs": 15,
-   "fetch_ok": 15,
+   "runs": 16,
+   "fetch_ok": 16,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -61204,11 +61204,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798121473
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/jk2024988/TV2024/HEAD/123.m3u": {
-   "runs": 15,
-   "fetch_ok": 15,
+   "runs": 16,
+   "fetch_ok": 16,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -61216,7 +61216,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798121471
+   "last_run": 1798322511
   },
   "https://raw.githubusercontent.com/peteythepanda/m3u/HEAD/tv.m3u": {
    "runs": 25,
@@ -61242,8 +61242,8 @@
    "last_run": 1798291358
   },
   "https://raw.githubusercontent.com/rvargas200787/LIsT-IpTv-mine.m3u/HEAD/NEW.m3u": {
-   "runs": 15,
-   "fetch_ok": 15,
+   "runs": 16,
+   "fetch_ok": 16,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -61251,7 +61251,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798121470
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/KiNGTV2025/King-/HEAD/canli.m3u": {
    "runs": 25,
@@ -61276,18 +61276,18 @@
    "zero_row": 0,
    "q_until": 1797975564,
    "found": 2130,
-   "alive": 46,
+   "alive": 40,
    "alive_hist": [
     40,
     40,
     40,
-    40,
     46,
     40,
     46,
     40,
     40,
-    46
+    46,
+    40
    ],
    "kind": "auto",
    "last_run": 1798291358
@@ -61305,8 +61305,8 @@
    "last_run": 1794564008
   },
   "https://raw.githubusercontent.com/jk2024988/TV2024/HEAD/v10.m3u": {
-   "runs": 15,
-   "fetch_ok": 15,
+   "runs": 16,
+   "fetch_ok": 16,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -61314,11 +61314,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798121472
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/jk2024988/TV2024/HEAD/n9%2B.m3u": {
-   "runs": 15,
-   "fetch_ok": 15,
+   "runs": 16,
+   "fetch_ok": 16,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -61326,7 +61326,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798121468
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/hhdblog/TR/HEAD/tv.m3u": {
    "runs": 22,
@@ -61352,8 +61352,8 @@
    "last_run": 1798291357
   },
   "https://raw.githubusercontent.com/belajarit45/index/HEAD/new.m3u": {
-   "runs": 15,
-   "fetch_ok": 15,
+   "runs": 16,
+   "fetch_ok": 16,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -61361,19 +61361,18 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798121469
+   "last_run": 1798322511
   },
   "https://raw.githubusercontent.com/archancel25/tvc/HEAD/mfa.m3u": {
-   "runs": 15,
-   "fetch_ok": 15,
+   "runs": 16,
+   "fetch_ok": 16,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
    "found": 32,
-   "alive": 3,
+   "alive": 2,
    "alive_hist": [
     3,
-    3,
     2,
     2,
     2,
@@ -61381,10 +61380,11 @@
     2,
     3,
     2,
-    3
+    3,
+    2
    ],
    "kind": "auto",
-   "last_run": 1798121472
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/tu1star/1ptv/HEAD/LA1.m3u": {
    "runs": 15,
@@ -61461,8 +61461,8 @@
    "last_run": 1798153486
   },
   "https://raw.githubusercontent.com/Phoenix89S/IpTV_playlist_2026Ru/HEAD/ogog.m3u": {
-   "runs": 4,
-   "fetch_ok": 4,
+   "runs": 5,
+   "fetch_ok": 5,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -61470,7 +61470,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1794694947
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/hakandemirci12ay/hakan812/HEAD/mk3.m3u": {
    "runs": 25,
@@ -61516,7 +61516,6 @@
    "found": 33,
    "alive": 3,
    "alive_hist": [
-    2,
     1,
     3,
     2,
@@ -61525,6 +61524,7 @@
     3,
     3,
     2,
+    3,
     3
    ],
    "kind": "auto",
@@ -61547,7 +61547,7 @@
     0,
     0,
     0,
-    0,
+    2,
     2
    ],
    "kind": "auto",
@@ -61605,8 +61605,8 @@
     5,
     5,
     5,
-    5,
     4,
+    5,
     5,
     5,
     5,
@@ -61617,8 +61617,8 @@
    "last_run": 1797068796
   },
   "https://raw.githubusercontent.com/Morpheuz2025/epgY/HEAD/st.m3u": {
-   "runs": 15,
-   "fetch_ok": 15,
+   "runs": 16,
+   "fetch_ok": 16,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -61626,7 +61626,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798121471
+   "last_run": 1798322511
   },
   "https://raw.githubusercontent.com/555ip/iptv/HEAD/index.m3u": {
    "runs": 25,
@@ -61635,18 +61635,18 @@
    "zero_row": 0,
    "q_until": 0,
    "found": 89,
-   "alive": 4,
+   "alive": 3,
    "alive_hist": [
     4,
     4,
-    4,
     3,
     4,
     4,
     4,
     4,
     3,
-    4
+    4,
+    3
    ],
    "kind": "auto",
    "last_run": 1798291357
@@ -61697,8 +61697,8 @@
    "last_run": 1798291358
   },
   "https://raw.githubusercontent.com/aabadfer/iptv/HEAD/tdt.m3u": {
-   "runs": 15,
-   "fetch_ok": 15,
+   "runs": 16,
+   "fetch_ok": 16,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -61717,7 +61717,7 @@
     1
    ],
    "kind": "auto",
-   "last_run": 1798121470
+   "last_run": 1798322511
   },
   "https://raw.githubusercontent.com/tecobaba/tecom3u/HEAD/guncel.m3u": {
    "runs": 2,
@@ -61765,11 +61765,11 @@
    "last_run": 1798153484
   },
   "https://raw.githubusercontent.com/mehmetey03/TV/HEAD/2.m3u": {
-   "runs": 22,
-   "fetch_ok": 22,
+   "runs": 23,
+   "fetch_ok": 23,
    "fails_row": 0,
-   "zero_row": 10,
-   "q_until": 1797975564,
+   "zero_row": 11,
+   "q_until": 1798582136,
    "found": 71,
    "alive": 0,
    "alive_hist": [
@@ -61785,7 +61785,7 @@
     0
    ],
    "kind": "auto",
-   "last_run": 1798291357
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/jk2024988/TV2024/HEAD/600.m3u": {
    "runs": 4,
@@ -61800,8 +61800,8 @@
    "last_run": 1794694948
   },
   "https://raw.githubusercontent.com/tsynik/tsynik.github.io/HEAD/tv.m3u": {
-   "runs": 15,
-   "fetch_ok": 15,
+   "runs": 16,
+   "fetch_ok": 16,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -61809,7 +61809,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798121473
+   "last_run": 1798322511
   },
   "https://raw.githubusercontent.com/jk2024988/TV2024/HEAD/v10%2B.m3u": {
    "runs": 4,
@@ -61847,8 +61847,8 @@
    "last_run": 1798291358
   },
   "https://raw.githubusercontent.com/jk2024988/TV2024/HEAD/z%2B.m3u": {
-   "runs": 15,
-   "fetch_ok": 15,
+   "runs": 16,
+   "fetch_ok": 16,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -61856,7 +61856,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798121470
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/Kodibd/ip/HEAD/index.m3u": {
    "runs": 25,
@@ -61867,7 +61867,6 @@
    "found": 154,
    "alive": 3,
    "alive_hist": [
-    3,
     2,
     3,
     2,
@@ -61876,6 +61875,7 @@
     3,
     3,
     2,
+    3,
     3
    ],
    "kind": "auto",
@@ -61923,9 +61923,8 @@
    "zero_row": 0,
    "q_until": 0,
    "found": 134,
-   "alive": 8,
+   "alive": 1,
    "alive_hist": [
-    1,
     1,
     1,
     0,
@@ -61934,7 +61933,8 @@
     1,
     8,
     1,
-    8
+    8,
+    1
    ],
    "kind": "auto",
    "last_run": 1798291357
@@ -61981,8 +61981,8 @@
    "last_run": 1798291356
   },
   "https://raw.githubusercontent.com/Rafail1082GitHUB/rafail1982.ru/HEAD/MIX2.m3u": {
-   "runs": 15,
-   "fetch_ok": 15,
+   "runs": 16,
+   "fetch_ok": 16,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -61990,7 +61990,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798121470
+   "last_run": 1798322511
   },
   "https://raw.githubusercontent.com/roblive/ipTV/HEAD/iptv3.m3u": {
    "runs": 11,
@@ -62034,8 +62034,8 @@
    "last_run": 1798121473
   },
   "https://raw.githubusercontent.com/justintxu/repo/HEAD/LR.m3u": {
-   "runs": 15,
-   "fetch_ok": 15,
+   "runs": 16,
+   "fetch_ok": 16,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62043,7 +62043,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798121471
+   "last_run": 1798322511
   },
   "https://raw.githubusercontent.com/bscandua/hophop/HEAD/stream/tv8.m3u8": {
    "runs": 37,
@@ -62078,8 +62078,8 @@
    "last_run": 1798291358
   },
   "https://raw.githubusercontent.com/DroidIPTV/droidiptv.github.io/HEAD/tv.m3u": {
-   "runs": 15,
-   "fetch_ok": 15,
+   "runs": 16,
+   "fetch_ok": 16,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62087,7 +62087,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798121470
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/bscandua/veyissss/HEAD/trgoals.m3u": {
    "runs": 11,
@@ -62144,8 +62144,8 @@
    "last_run": 1798291358
   },
   "https://raw.githubusercontent.com/saif-uddin-shrabon/IPFILE/HEAD/sqi.m3u": {
-   "runs": 15,
-   "fetch_ok": 15,
+   "runs": 16,
+   "fetch_ok": 16,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62153,11 +62153,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798121472
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/BahyOsama/marioo/HEAD/dd.m3u": {
-   "runs": 15,
-   "fetch_ok": 15,
+   "runs": 16,
+   "fetch_ok": 16,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62165,7 +62165,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798121472
+   "last_run": 1798322511
   },
   "https://raw.githubusercontent.com/Yusufdkci/iptv/HEAD/liste.m3u": {
    "runs": 25,
@@ -62203,8 +62203,8 @@
    "last_run": 1798291358
   },
   "https://raw.githubusercontent.com/antolexalex/prueba/HEAD/tv.m3u": {
-   "runs": 15,
-   "fetch_ok": 15,
+   "runs": 16,
+   "fetch_ok": 16,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62212,11 +62212,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798121472
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/aygitci/trtv/HEAD/eftv.m3u": {
-   "runs": 30,
-   "fetch_ok": 30,
+   "runs": 31,
+   "fetch_ok": 31,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62226,20 +62226,20 @@
     1,
     1,
     1,
-    1,
     13,
     13,
     1,
     14,
     1,
+    14,
     14
    ],
    "kind": "auto",
-   "last_run": 1798291357
+   "last_run": 1798322511
   },
   "https://raw.githubusercontent.com/ajonx/Ambyar-IPTV/HEAD/Usee.m3u": {
-   "runs": 15,
-   "fetch_ok": 15,
+   "runs": 16,
+   "fetch_ok": 16,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62247,7 +62247,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798121471
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/satmike1/Senderliste/HEAD/TR.m3u": {
    "runs": 25,
@@ -62424,8 +62424,8 @@
    "last_run": 1796872692
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/sports.m3u": {
-   "runs": 90,
-   "fetch_ok": 90,
+   "runs": 91,
+   "fetch_ok": 91,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62433,11 +62433,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/sports_hd.m3u": {
-   "runs": 90,
-   "fetch_ok": 89,
+   "runs": 91,
+   "fetch_ok": 90,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62445,11 +62445,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/sports_sd.m3u": {
-   "runs": 90,
-   "fetch_ok": 90,
+   "runs": 91,
+   "fetch_ok": 91,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62457,11 +62457,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/all.m3u": {
-   "runs": 90,
-   "fetch_ok": 90,
+   "runs": 91,
+   "fetch_ok": 91,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62469,11 +62469,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/animation.m3u": {
-   "runs": 90,
-   "fetch_ok": 90,
+   "runs": 91,
+   "fetch_ok": 91,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62481,11 +62481,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/animation_hd.m3u": {
-   "runs": 90,
-   "fetch_ok": 90,
+   "runs": 91,
+   "fetch_ok": 91,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62493,11 +62493,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/animation_sd.m3u": {
-   "runs": 90,
-   "fetch_ok": 90,
+   "runs": 91,
+   "fetch_ok": 91,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62505,11 +62505,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/business.m3u": {
-   "runs": 90,
-   "fetch_ok": 90,
+   "runs": 91,
+   "fetch_ok": 91,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62517,11 +62517,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/business_hd.m3u": {
-   "runs": 90,
-   "fetch_ok": 90,
+   "runs": 91,
+   "fetch_ok": 91,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62529,11 +62529,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/business_sd.m3u": {
-   "runs": 90,
-   "fetch_ok": 90,
+   "runs": 91,
+   "fetch_ok": 91,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62541,11 +62541,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/culture.m3u": {
-   "runs": 90,
-   "fetch_ok": 90,
+   "runs": 91,
+   "fetch_ok": 91,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62553,11 +62553,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/culture_hd.m3u": {
-   "runs": 90,
-   "fetch_ok": 90,
+   "runs": 91,
+   "fetch_ok": 91,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62565,11 +62565,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/culture_sd.m3u": {
-   "runs": 90,
-   "fetch_ok": 89,
+   "runs": 91,
+   "fetch_ok": 90,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62577,11 +62577,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/documentary.m3u": {
-   "runs": 90,
-   "fetch_ok": 90,
+   "runs": 91,
+   "fetch_ok": 91,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62589,11 +62589,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/documentary_hd.m3u": {
-   "runs": 90,
-   "fetch_ok": 90,
+   "runs": 91,
+   "fetch_ok": 91,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62601,11 +62601,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/documentary_sd.m3u": {
-   "runs": 90,
-   "fetch_ok": 90,
+   "runs": 91,
+   "fetch_ok": 91,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62613,11 +62613,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/education.m3u": {
-   "runs": 90,
-   "fetch_ok": 90,
+   "runs": 91,
+   "fetch_ok": 91,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62625,11 +62625,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/education_hd.m3u": {
-   "runs": 90,
-   "fetch_ok": 90,
+   "runs": 91,
+   "fetch_ok": 91,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62637,11 +62637,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/education_sd.m3u": {
-   "runs": 90,
-   "fetch_ok": 90,
+   "runs": 91,
+   "fetch_ok": 91,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62649,11 +62649,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/entertainment.m3u": {
-   "runs": 90,
-   "fetch_ok": 90,
+   "runs": 91,
+   "fetch_ok": 91,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62661,11 +62661,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/entertainment_hd.m3u": {
-   "runs": 90,
-   "fetch_ok": 89,
+   "runs": 91,
+   "fetch_ok": 90,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62673,11 +62673,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/entertainment_sd.m3u": {
-   "runs": 90,
-   "fetch_ok": 90,
+   "runs": 91,
+   "fetch_ok": 91,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62685,11 +62685,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/general.m3u": {
-   "runs": 90,
-   "fetch_ok": 89,
+   "runs": 91,
+   "fetch_ok": 90,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62697,11 +62697,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/general_hd.m3u": {
-   "runs": 90,
-   "fetch_ok": 90,
+   "runs": 91,
+   "fetch_ok": 91,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62709,11 +62709,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/general_sd.m3u": {
-   "runs": 90,
-   "fetch_ok": 90,
+   "runs": 91,
+   "fetch_ok": 91,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62721,11 +62721,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/hd.m3u": {
-   "runs": 90,
-   "fetch_ok": 90,
+   "runs": 91,
+   "fetch_ok": 91,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62733,11 +62733,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/kids.m3u": {
-   "runs": 90,
-   "fetch_ok": 89,
+   "runs": 91,
+   "fetch_ok": 90,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62745,11 +62745,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/kids_hd.m3u": {
-   "runs": 90,
-   "fetch_ok": 90,
+   "runs": 91,
+   "fetch_ok": 91,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62757,11 +62757,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/kids_sd.m3u": {
-   "runs": 90,
-   "fetch_ok": 90,
+   "runs": 91,
+   "fetch_ok": 91,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62769,11 +62769,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/lifestyle.m3u": {
-   "runs": 90,
-   "fetch_ok": 90,
+   "runs": 91,
+   "fetch_ok": 91,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62781,11 +62781,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/lifestyle_hd.m3u": {
-   "runs": 90,
-   "fetch_ok": 90,
+   "runs": 91,
+   "fetch_ok": 91,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62793,23 +62793,23 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/lifestyle_sd.m3u": {
-   "runs": 90,
+   "runs": 91,
    "fetch_ok": 0,
-   "fails_row": 90,
+   "fails_row": 91,
    "zero_row": 0,
    "q_until": 0,
    "found": 0,
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/music.m3u": {
-   "runs": 90,
-   "fetch_ok": 90,
+   "runs": 91,
+   "fetch_ok": 91,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62817,11 +62817,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/music_hd.m3u": {
-   "runs": 90,
-   "fetch_ok": 90,
+   "runs": 91,
+   "fetch_ok": 91,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62829,11 +62829,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/music_sd.m3u": {
-   "runs": 90,
-   "fetch_ok": 90,
+   "runs": 91,
+   "fetch_ok": 91,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62841,11 +62841,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/news.m3u": {
-   "runs": 90,
-   "fetch_ok": 89,
+   "runs": 91,
+   "fetch_ok": 90,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62853,11 +62853,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/news_hd.m3u": {
-   "runs": 90,
-   "fetch_ok": 90,
+   "runs": 91,
+   "fetch_ok": 91,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62865,11 +62865,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/news_sd.m3u": {
-   "runs": 90,
-   "fetch_ok": 90,
+   "runs": 91,
+   "fetch_ok": 91,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62877,11 +62877,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/outdoor.m3u": {
-   "runs": 90,
-   "fetch_ok": 90,
+   "runs": 91,
+   "fetch_ok": 91,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62889,11 +62889,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/Maxsool/open-tv-playlist/main/playlists/tur/outdoor_hd.m3u": {
-   "runs": 90,
-   "fetch_ok": 90,
+   "runs": 91,
+   "fetch_ok": 91,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62901,7 +62901,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "http://specialboxxserver.com:8080/get.php?username=@01Zero01Adana&password=jYD6uYebDJsM&type=m3u_plus": {
    "runs": 1,
@@ -62951,8 +62951,8 @@
    "last_run": 1798121471
   },
   "https://raw.githubusercontent.com/macukadam/iptv/main/tr.m3u": {
-   "runs": 84,
-   "fetch_ok": 84,
+   "runs": 85,
+   "fetch_ok": 85,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62960,11 +62960,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/macukadam/iptv/main/en.m3u": {
-   "runs": 84,
-   "fetch_ok": 83,
+   "runs": 85,
+   "fetch_ok": 84,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62972,11 +62972,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/macukadam/iptv/main/kids.m3u": {
-   "runs": 84,
-   "fetch_ok": 84,
+   "runs": 85,
+   "fetch_ok": 85,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -62984,7 +62984,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/Joker-Cold/HK-IPTV/HEAD/COLD_OK.m3u8": {
    "runs": 25,
@@ -63094,8 +63094,8 @@
    "last_run": 1797410580
   },
   "https://raw.githubusercontent.com/kilirushi/iptv/HEAD/mq.m3u": {
-   "runs": 11,
-   "fetch_ok": 11,
+   "runs": 12,
+   "fetch_ok": 12,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63103,7 +63103,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798121468
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/junguler/m3u-radio-music-playlists/HEAD/90s.m3u": {
    "runs": 7,
@@ -63118,8 +63118,8 @@
    "last_run": 1796543158
   },
   "https://raw.githubusercontent.com/kilirushi/iptv/HEAD/gn.m3u": {
-   "runs": 11,
-   "fetch_ok": 11,
+   "runs": 12,
+   "fetch_ok": 12,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63127,11 +63127,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798121473
+   "last_run": 1798322511
   },
   "https://raw.githubusercontent.com/tokio14-dot/prrr/HEAD/01.m3u": {
-   "runs": 10,
-   "fetch_ok": 10,
+   "runs": 11,
+   "fetch_ok": 11,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63139,11 +63139,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1797455602
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/kilirushi/iptv/HEAD/hn.m3u": {
-   "runs": 11,
-   "fetch_ok": 11,
+   "runs": 12,
+   "fetch_ok": 12,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63151,11 +63151,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798121471
+   "last_run": 1798322511
   },
   "https://raw.githubusercontent.com/kilirushi/iptv/HEAD/az.m3u": {
-   "runs": 11,
-   "fetch_ok": 11,
+   "runs": 12,
+   "fetch_ok": 12,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63163,7 +63163,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798121470
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/PAANMILE/true-iptv/main/true_tv.m3u": {
    "runs": 2,
@@ -63273,8 +63273,8 @@
    "last_run": 1798006411
   },
   "https://raw.githubusercontent.com/SeaItSelf/iptv/main/trk2.m3u": {
-   "runs": 73,
-   "fetch_ok": 73,
+   "runs": 74,
+   "fetch_ok": 74,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63282,18 +63282,17 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/SeaItSelf/iptv/main/t%C3%BCrk.m3u": {
-   "runs": 73,
-   "fetch_ok": 72,
+   "runs": 74,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
    "found": 237,
    "alive": 3,
    "alive_hist": [
-    1,
     2,
     3,
     3,
@@ -63302,10 +63301,11 @@
     1,
     3,
     3,
+    3,
     3
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/PyC7aM/IPTV/HEAD/RUTV.m3u8": {
    "runs": 1,
@@ -63407,8 +63407,8 @@
    "last_run": 1798239867
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/sports.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63416,11 +63416,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/sports_hd.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63428,11 +63428,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/sports_sd.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63440,11 +63440,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/all.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63455,11 +63455,11 @@
     1
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/animation.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63467,11 +63467,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/animation_hd.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63479,11 +63479,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/animation_sd.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63491,11 +63491,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/auto.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63503,11 +63503,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/auto_hd.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63515,23 +63515,23 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/auto_sd.m3u": {
-   "runs": 72,
+   "runs": 73,
    "fetch_ok": 0,
-   "fails_row": 72,
+   "fails_row": 73,
    "zero_row": 0,
    "q_until": 0,
    "found": 0,
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/business.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63539,11 +63539,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/business_hd.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63551,11 +63551,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/business_sd.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63563,11 +63563,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/culture.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63575,11 +63575,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/culture_hd.m3u": {
-   "runs": 72,
-   "fetch_ok": 71,
+   "runs": 73,
+   "fetch_ok": 72,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63587,11 +63587,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/culture_sd.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63599,11 +63599,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/documentary.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63611,11 +63611,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/documentary_hd.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63623,11 +63623,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/documentary_sd.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63635,11 +63635,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/education.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63647,11 +63647,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/education_hd.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63659,11 +63659,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/education_sd.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63671,11 +63671,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/entertainment.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63683,11 +63683,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/entertainment_hd.m3u": {
-   "runs": 72,
-   "fetch_ok": 71,
+   "runs": 73,
+   "fetch_ok": 72,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63695,11 +63695,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/entertainment_sd.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63707,11 +63707,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/general.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63719,11 +63719,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/general_hd.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63731,11 +63731,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/general_sd.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63743,11 +63743,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/hd.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63755,11 +63755,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/kids.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63767,11 +63767,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/kids_hd.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63779,11 +63779,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/kids_sd.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63791,11 +63791,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/lifestyle.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63803,11 +63803,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/lifestyle_hd.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63815,23 +63815,23 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/lifestyle_sd.m3u": {
-   "runs": 72,
+   "runs": 73,
    "fetch_ok": 0,
-   "fails_row": 72,
+   "fails_row": 73,
    "zero_row": 0,
    "q_until": 0,
    "found": 0,
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/music.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63839,11 +63839,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/music_hd.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63851,11 +63851,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/music_sd.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63863,11 +63863,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/news.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63875,11 +63875,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/playonmonkey/open-tv-atlas/main/playlists/tur/news_hd.m3u": {
-   "runs": 72,
-   "fetch_ok": 72,
+   "runs": 73,
+   "fetch_ok": 73,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63887,19 +63887,18 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/ahmetsitkibeker3/turk-IPTV/main/247626%20%282%29.m3u": {
-   "runs": 71,
-   "fetch_ok": 71,
+   "runs": 72,
+   "fetch_ok": 72,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
    "found": 92,
-   "alive": 2,
+   "alive": 5,
    "alive_hist": [
     2,
-    2,
     3,
     3,
     3,
@@ -63907,14 +63906,15 @@
     3,
     2,
     2,
-    2
+    2,
+    5
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/ahmetsitkibeker3/turk-IPTV/main/index.m3u": {
-   "runs": 71,
-   "fetch_ok": 71,
+   "runs": 72,
+   "fetch_ok": 72,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -63922,18 +63922,17 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/ftm2941/listeler/HEAD/kanallar_arda.m3u8": {
    "runs": 11,
    "fetch_ok": 11,
    "fails_row": 0,
-   "zero_row": 0,
+   "zero_row": 1,
    "q_until": 1798160140,
    "found": 12,
-   "alive": 3,
+   "alive": 0,
    "alive_hist": [
-    2,
     0,
     0,
     0,
@@ -63942,7 +63941,8 @@
     0,
     0,
     3,
-    3
+    3,
+    0
    ],
    "kind": "auto",
    "last_run": 1798265292
@@ -64226,8 +64226,8 @@
    "last_run": 1797258311
   },
   "https://raw.githubusercontent.com/ailantus/TvListesi/main/app/src/main/assets/yerlesik_liste.m3u": {
-   "runs": 58,
-   "fetch_ok": 58,
+   "runs": 59,
+   "fetch_ok": 59,
    "fails_row": 0,
    "zero_row": 1,
    "q_until": 0,
@@ -64237,11 +64237,11 @@
     0
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/ailantus/TvListesi/main/sunucu/channels.m3u": {
-   "runs": 58,
-   "fetch_ok": 58,
+   "runs": 59,
+   "fetch_ok": 59,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -64249,7 +64249,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/quervo/my-playlists/HEAD/JAPANCH.m3u8": {
    "runs": 13,
@@ -64305,12 +64305,12 @@
     1,
     1,
     1,
-    1,
     2,
     2,
     4,
     4,
     2,
+    4,
     4
    ],
    "kind": "auto",
@@ -64374,11 +64374,11 @@
     3,
     3,
     3,
-    3,
     6,
     4,
     4,
     4,
+    3,
     3,
     3
    ],
@@ -64511,12 +64511,12 @@
    "alive": 8,
    "alive_hist": [
     9,
-    9,
     8,
     8,
     7,
     7,
     7,
+    8,
     8,
     8,
     8
@@ -64550,10 +64550,9 @@
    "zero_row": 0,
    "q_until": 0,
    "found": 97,
-   "alive": 3,
+   "alive": 4,
    "alive_hist": [
     4,
-    4,
     3,
     4,
     4,
@@ -64561,7 +64560,8 @@
     3,
     4,
     3,
-    3
+    3,
+    4
    ],
    "kind": "auto",
    "last_run": 1798291358
@@ -64585,9 +64585,8 @@
    "zero_row": 0,
    "q_until": 0,
    "found": 436,
-   "alive": 2,
+   "alive": 1,
    "alive_hist": [
-    1,
     1,
     1,
     1,
@@ -64596,7 +64595,8 @@
     8,
     8,
     3,
-    2
+    2,
+    1
    ],
    "kind": "auto",
    "last_run": 1798291357
@@ -64658,20 +64658,20 @@
    "last_run": 1798006411
   },
   "https://raw.githubusercontent.com/mrmetinn-cmyk/turk-iptv/main/turk.m3u8": {
-   "runs": 55,
-   "fetch_ok": 55,
+   "runs": 56,
+   "fetch_ok": 56,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
-   "found": 161,
+   "found": 159,
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/kutukefe899-star/PRO-IPTV/main/turkiye-origin-iptv.m3u": {
-   "runs": 54,
-   "fetch_ok": 54,
+   "runs": 55,
+   "fetch_ok": 55,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -64679,14 +64679,14 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/mfd-cs/tv-list/main/custom_playlist.m3u": {
-   "runs": 14,
-   "fetch_ok": 14,
+   "runs": 15,
+   "fetch_ok": 15,
    "fails_row": 0,
-   "zero_row": 10,
-   "q_until": 1798293910,
+   "zero_row": 11,
+   "q_until": 1798582136,
    "found": 55,
    "alive": 0,
    "alive_hist": [
@@ -64702,18 +64702,17 @@
     0
    ],
    "kind": "auto",
-   "last_run": 1798034447
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/mammadow/az-tr-iptv/main/dist/playlist.m3u": {
-   "runs": 53,
-   "fetch_ok": 53,
+   "runs": 54,
+   "fetch_ok": 54,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
    "found": 121,
    "alive": 3,
    "alive_hist": [
-    16,
     17,
     19,
     18,
@@ -64722,10 +64721,11 @@
     3,
     2,
     2,
+    3,
     3
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/HEAD/historico-links/adicoes/2026-11-15_05-02-22_UTC_run-43679313332/Tv.m3u8": {
    "runs": 10,
@@ -64969,6 +64969,7 @@
    "alive": 1,
    "alive_hist": [
     1,
+    1,
     1
    ],
    "kind": "auto",
@@ -65175,18 +65176,19 @@
    "last_run": 1798265294
   },
   "https://raw.githubusercontent.com/53RH47/Iptvturk/HEAD/iptv.m3u": {
-   "runs": 8,
-   "fetch_ok": 8,
+   "runs": 9,
+   "fetch_ok": 9,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
    "found": 16,
    "alive": 1,
    "alive_hist": [
+    1,
     1
    ],
    "kind": "auto",
-   "last_run": 1798121473
+   "last_run": 1798322510
   },
   "https://raw.githubusercontent.com/woodyytalo/playlist.canais.turcos/HEAD/historico-links/adicoes/2026-11-15_05-28-44_UTC_run-43681227015/Tv.m3u8": {
    "runs": 7,
@@ -65341,10 +65343,11 @@
    "zero_row": 0,
    "q_until": 0,
    "found": 186,
-   "alive": 29,
+   "alive": 30,
    "alive_hist": [
     29,
-    29
+    29,
+    30
    ],
    "kind": "auto",
    "last_run": 1798265292
@@ -65421,11 +65424,11 @@
    "last_run": 1798153488
   },
   "https://raw.githubusercontent.com/hjinlabs-netizen/iptv-kanallari/main/playlist.m3u": {
-   "runs": 23,
-   "fetch_ok": 23,
+   "runs": 24,
+   "fetch_ok": 24,
    "fails_row": 0,
-   "zero_row": 8,
-   "q_until": 1797975564,
+   "zero_row": 9,
+   "q_until": 1798582136,
    "found": 17,
    "alive": 0,
    "alive_hist": [
@@ -65436,14 +65439,15 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/9r5mps86y6-png/turk-iptv/main/tv.m3u": {
-   "runs": 33,
-   "fetch_ok": 33,
+   "runs": 34,
+   "fetch_ok": 34,
    "fails_row": 0,
    "zero_row": 6,
    "q_until": 1798003312,
@@ -65458,11 +65462,11 @@
     0
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/lolomiq2024-collab/try-IPTV/main/channels/iptv.m3u": {
-   "runs": 48,
-   "fetch_ok": 48,
+   "runs": 49,
+   "fetch_ok": 49,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -65470,11 +65474,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/lolomiq2024-collab/try-IPTV/main/channels/live.m3u": {
-   "runs": 48,
-   "fetch_ok": 48,
+   "runs": 49,
+   "fetch_ok": 49,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -65493,18 +65497,17 @@
     4
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/tr-tv.m3u": {
-   "runs": 47,
-   "fetch_ok": 47,
+   "runs": 48,
+   "fetch_ok": 48,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
    "found": 290,
-   "alive": 20,
+   "alive": 21,
    "alive_hist": [
-    21,
     20,
     7,
     23,
@@ -65513,26 +65516,27 @@
     21,
     20,
     21,
-    20
+    20,
+    21
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/kozatv_yt.m3u8": {
-   "runs": 47,
+   "runs": 48,
    "fetch_ok": 0,
-   "fails_row": 47,
+   "fails_row": 48,
    "zero_row": 0,
    "q_until": 0,
    "found": 0,
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/offline.m3u8": {
-   "runs": 47,
-   "fetch_ok": 47,
+   "runs": 48,
+   "fetch_ok": 48,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -65540,174 +65544,173 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/yayinci_chips.m3u8": {
-   "runs": 47,
+   "runs": 48,
    "fetch_ok": 0,
-   "fails_row": 47,
+   "fails_row": 48,
    "zero_row": 0,
    "q_until": 0,
    "found": 0,
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/yayinci_ebonivon.m3u8": {
-   "runs": 47,
+   "runs": 48,
    "fetch_ok": 0,
-   "fails_row": 47,
+   "fails_row": 48,
    "zero_row": 0,
    "q_until": 0,
    "found": 0,
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/yayinci_elraenn.m3u8": {
-   "runs": 47,
+   "runs": 48,
    "fetch_ok": 0,
-   "fails_row": 47,
+   "fails_row": 48,
    "zero_row": 0,
    "q_until": 0,
    "found": 0,
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/yayinci_elwind.m3u8": {
-   "runs": 47,
+   "runs": 48,
    "fetch_ok": 0,
-   "fails_row": 47,
+   "fails_row": 48,
    "zero_row": 0,
    "q_until": 0,
    "found": 0,
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/yayinci_eray.m3u8": {
-   "runs": 47,
+   "runs": 48,
    "fetch_ok": 0,
-   "fails_row": 47,
+   "fails_row": 48,
    "zero_row": 0,
    "q_until": 0,
    "found": 0,
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/yayinci_hype.m3u8": {
-   "runs": 47,
+   "runs": 48,
    "fetch_ok": 0,
-   "fails_row": 47,
+   "fails_row": 48,
    "zero_row": 0,
    "q_until": 0,
    "found": 0,
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/yayinci_jahrein.m3u8": {
-   "runs": 47,
+   "runs": 48,
    "fetch_ok": 0,
-   "fails_row": 47,
+   "fails_row": 48,
    "zero_row": 0,
    "q_until": 0,
    "found": 0,
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/yayinci_nemesis.m3u8": {
-   "runs": 47,
+   "runs": 48,
    "fetch_ok": 0,
-   "fails_row": 47,
+   "fails_row": 48,
    "zero_row": 0,
    "q_until": 0,
    "found": 0,
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/yayinci_purplebixi.m3u8": {
-   "runs": 47,
+   "runs": 48,
    "fetch_ok": 0,
-   "fails_row": 47,
+   "fails_row": 48,
    "zero_row": 0,
    "q_until": 0,
    "found": 0,
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/yayinci_rammus53.m3u8": {
-   "runs": 47,
+   "runs": 48,
    "fetch_ok": 0,
-   "fails_row": 47,
+   "fails_row": 48,
    "zero_row": 0,
    "q_until": 0,
    "found": 0,
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/yayinci_rraenee.m3u8": {
-   "runs": 47,
+   "runs": 48,
    "fetch_ok": 0,
-   "fails_row": 47,
+   "fails_row": 48,
    "zero_row": 0,
    "q_until": 0,
    "found": 0,
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/yayinci_wtcn.m3u8": {
-   "runs": 47,
+   "runs": 48,
    "fetch_ok": 0,
-   "fails_row": 47,
+   "fails_row": 48,
    "zero_row": 0,
    "q_until": 0,
    "found": 0,
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/merihfiliz/m3u-tv-list/main/streams/yayinci_zeon.m3u8": {
-   "runs": 47,
+   "runs": 48,
    "fetch_ok": 0,
-   "fails_row": 47,
+   "fails_row": 48,
    "zero_row": 0,
    "q_until": 0,
    "found": 0,
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/gcyildiz50-source/turkiye-iptv-m3u-m3u8/main/kanallar.m3u": {
-   "runs": 47,
-   "fetch_ok": 47,
+   "runs": 48,
+   "fetch_ok": 48,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
    "found": 444,
-   "alive": 8,
+   "alive": 9,
    "alive_hist": [
-    9,
     9,
     9,
     9,
@@ -65716,14 +65719,15 @@
     8,
     5,
     7,
-    8
+    8,
+    9
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/gcyildiz50-source/turkiye-iptv-m3u-m3u8/main/kanallar.m3u8": {
-   "runs": 47,
-   "fetch_ok": 46,
+   "runs": 48,
+   "fetch_ok": 47,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -65731,11 +65735,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/gcyildiz50-source/turkiye-iptv-m3u-m3u8/main/cocuk.m3u": {
-   "runs": 47,
-   "fetch_ok": 47,
+   "runs": 48,
+   "fetch_ok": 48,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -65743,11 +65747,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/gcyildiz50-source/turkiye-iptv-m3u-m3u8/main/cocuk.m3u8": {
-   "runs": 47,
-   "fetch_ok": 46,
+   "runs": 48,
+   "fetch_ok": 47,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -65755,11 +65759,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/gcyildiz50-source/turkiye-iptv-m3u-m3u8/main/top50.m3u": {
-   "runs": 47,
-   "fetch_ok": 47,
+   "runs": 48,
+   "fetch_ok": 48,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -65767,11 +65771,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/gcyildiz50-source/turkiye-iptv-m3u-m3u8/main/top50.m3u8": {
-   "runs": 47,
-   "fetch_ok": 47,
+   "runs": 48,
+   "fetch_ok": 48,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -65779,7 +65783,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/kimbumuratyavuz/capcanli/HEAD/spqr.m3u": {
    "runs": 18,
@@ -65859,9 +65863,8 @@
    "zero_row": 0,
    "q_until": 0,
    "found": 89,
-   "alive": 4,
+   "alive": 2,
    "alive_hist": [
-    5,
     3,
     0,
     4,
@@ -65870,7 +65873,8 @@
     2,
     1,
     1,
-    4
+    4,
+    2
    ],
    "kind": "auto",
    "last_run": 1798291357
@@ -65885,12 +65889,12 @@
    "alive": 1,
    "alive_hist": [
     1,
-    1,
     2,
     1,
     3,
     2,
     2,
+    1,
     1,
     1,
     1
@@ -65993,8 +65997,8 @@
    "last_run": 1796543157
   },
   "https://raw.githubusercontent.com/gsenbasak-stack/tivimate-tr/main/output/tivimate_tr.m3u": {
-   "runs": 46,
-   "fetch_ok": 46,
+   "runs": 47,
+   "fetch_ok": 47,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -66007,13 +66011,13 @@
     1,
     1,
     1,
-    1,
     2,
+    1,
     1,
     1
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/gambler65/kongresi1908/HEAD/vlagor1.m3u": {
    "runs": 1,
@@ -66076,15 +66080,14 @@
    "last_run": 1798265294
   },
   "https://raw.githubusercontent.com/LaurenceBarness/turkce-iptv-listesi-2/main/242319.m3u": {
-   "runs": 37,
-   "fetch_ok": 36,
+   "runs": 38,
+   "fetch_ok": 37,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
    "found": 364,
-   "alive": 113,
+   "alive": 115,
    "alive_hist": [
-    110,
     105,
     112,
     112,
@@ -66093,10 +66096,11 @@
     117,
     100,
     149,
-    113
+    113,
+    115
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/misterko91-hash/turkiye-iptv-m3u-m3u8/main/kanallar.m3u": {
    "runs": 1,
@@ -66171,15 +66175,14 @@
    "last_run": 1796943727
   },
   "https://raw.githubusercontent.com/LaurenceBarness/turkce-iptv-listesi/main/001.m3u": {
-   "runs": 37,
-   "fetch_ok": 37,
+   "runs": 38,
+   "fetch_ok": 38,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
    "found": 163,
-   "alive": 39,
+   "alive": 41,
    "alive_hist": [
-    10,
     10,
     10,
     9,
@@ -66188,10 +66191,11 @@
     39,
     39,
     6,
-    39
+    39,
+    41
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/HEAD/swisscom-hd.m3u": {
    "runs": 13,
@@ -66222,6 +66226,7 @@
     5,
     0,
     0,
+    6,
     6
    ],
    "kind": "auto",
@@ -66278,9 +66283,8 @@
    "zero_row": 0,
    "q_until": 0,
    "found": 82,
-   "alive": 4,
+   "alive": 2,
    "alive_hist": [
-    2,
     4,
     1,
     5,
@@ -66289,7 +66293,8 @@
     2,
     5,
     4,
-    4
+    4,
+    2
    ],
    "kind": "auto",
    "last_run": 1798291357
@@ -66415,15 +66420,15 @@
    "last_run": 1798239868
   },
   "https://raw.githubusercontent.com/said19605353gemini-cell/OrsayIPTV/main/lists/Haber_TV.m3u": {
-   "runs": 34,
-   "fetch_ok": 33,
+   "runs": 35,
+   "fetch_ok": 34,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
    "found": 13,
    "alive": 11,
    "alive_hist": [
-    10,
+    11,
     11,
     11,
     11,
@@ -66435,11 +66440,11 @@
     11
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/said19605353gemini-cell/OrsayIPTV/main/lists/Spor_TV.m3u": {
-   "runs": 34,
-   "fetch_ok": 34,
+   "runs": 35,
+   "fetch_ok": 35,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -66447,22 +66452,22 @@
    "alive": 4,
    "alive_hist": [
     4,
-    4,
     3,
     4,
     4,
     3,
     3,
+    4,
     4,
     4,
     4
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/said19605353gemini-cell/OrsayIPTV/main/lists/Ulusal_TV.m3u": {
-   "runs": 34,
-   "fetch_ok": 33,
+   "runs": 35,
+   "fetch_ok": 34,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -66472,8 +66477,8 @@
     2,
     2,
     2,
-    2,
     1,
+    2,
     2,
     2,
     2,
@@ -66481,11 +66486,11 @@
     2
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/said19605353gemini-cell/OrsayIPTV/main/lists/Yerel_Genel.m3u": {
-   "runs": 34,
-   "fetch_ok": 34,
+   "runs": 35,
+   "fetch_ok": 35,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -66504,18 +66509,17 @@
     32
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/said19605353gemini-cell/OrsayIPTV/main/lists/Tum_Kanallar_113.m3u": {
-   "runs": 34,
-   "fetch_ok": 34,
+   "runs": 35,
+   "fetch_ok": 35,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
    "found": 113,
-   "alive": 18,
+   "alive": 19,
    "alive_hist": [
-    19,
     18,
     19,
     20,
@@ -66524,14 +66528,15 @@
     19,
     31,
     19,
-    18
+    18,
+    19
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/said19605353gemini-cell/OrsayIPTV/main/lists/Belgesel_Cocuk.m3u": {
-   "runs": 34,
-   "fetch_ok": 34,
+   "runs": 35,
+   "fetch_ok": 35,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -66539,11 +66544,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/said19605353gemini-cell/OrsayIPTV/main/lists/Muzik_Eglence.m3u": {
-   "runs": 34,
-   "fetch_ok": 34,
+   "runs": 35,
+   "fetch_ok": 35,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -66551,7 +66556,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/helenfernanda/gratis/HEAD/iptvlegal.m3u": {
    "runs": 5,
@@ -66644,8 +66649,8 @@
    "last_run": 1798121471
   },
   "https://raw.githubusercontent.com/ivalenzuela/rokutv/HEAD/papa.m3u": {
-   "runs": 4,
-   "fetch_ok": 4,
+   "runs": 5,
+   "fetch_ok": 5,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -66663,7 +66668,7 @@
     1
    ],
    "kind": "auto",
-   "last_run": 1798121470
+   "last_run": 1798322511
   },
   "https://raw.githubusercontent.com/junguler/m3u-radio-music-playlists/HEAD/%2Bmerged%2B/m/mixes.m3u": {
    "runs": 2,
@@ -66728,7 +66733,7 @@
    "runs": 4,
    "fetch_ok": 4,
    "fails_row": 0,
-   "zero_row": 1,
+   "zero_row": 2,
    "q_until": 0,
    "found": 500,
    "alive": 0,
@@ -66741,7 +66746,7 @@
     1,
     1,
     1,
-    1,
+    0,
     0
    ],
    "kind": "auto",
@@ -66825,8 +66830,8 @@
    "last_run": 1797743727
   },
   "https://raw.githubusercontent.com/buharkentli009/turkije-iptv/main/Turkey-TRT-officieel-test.m3u": {
-   "runs": 33,
-   "fetch_ok": 33,
+   "runs": 34,
+   "fetch_ok": 34,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -66834,18 +66839,17 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/buharkentli009/turkije-iptv/main/Turkey-gecategoriseerd.m3u": {
-   "runs": 33,
-   "fetch_ok": 32,
+   "runs": 34,
+   "fetch_ok": 33,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
    "found": 1131,
-   "alive": 50,
+   "alive": 26,
    "alive_hist": [
-    68,
     56,
     105,
     73,
@@ -66854,10 +66858,11 @@
     69,
     57,
     114,
-    50
+    50,
+    26
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/buharkentli009/turkije-iptv/main/power-yabanci-dizi.m3u": {
    "runs": 7,
@@ -66932,8 +66937,8 @@
     8,
     8,
     8,
-    8,
     7,
+    8,
     8,
     8
    ],
@@ -66950,8 +66955,8 @@
    "alive": 15,
    "alive_hist": [
     15,
-    15,
     14,
+    15,
     15,
     15,
     15,
@@ -66976,8 +66981,8 @@
    "last_run": 1797455604
   },
   "https://raw.githubusercontent.com/mesutcandemir39/liste/main/kaynak.m3u": {
-   "runs": 31,
-   "fetch_ok": 31,
+   "runs": 32,
+   "fetch_ok": 32,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -66988,19 +66993,19 @@
     2,
     2,
     2,
-    2,
     3,
     1,
     4,
     3,
+    3,
     3
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/mesutcandemir39/liste/main/liste.m3u": {
-   "runs": 31,
-   "fetch_ok": 31,
+   "runs": 32,
+   "fetch_ok": 32,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -67008,7 +67013,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/yaskar661-lgtm/stream/HEAD/trkvz/atv.m3u8": {
    "runs": 12,
@@ -67067,10 +67072,10 @@
     3,
     3,
     3,
-    3,
     2,
     2,
     4,
+    2,
     2
    ],
    "kind": "auto",
@@ -67128,7 +67133,6 @@
    "found": 30,
    "alive": 1,
    "alive_hist": [
-    4,
     3,
     4,
     4,
@@ -67137,14 +67141,15 @@
     4,
     2,
     1,
+    1,
     1
    ],
    "kind": "auto",
    "last_run": 1798207660
   },
   "https://raw.githubusercontent.com/AegeanWorks/TR-IPTV/main/tr-merged.m3u": {
-   "runs": 30,
-   "fetch_ok": 30,
+   "runs": 31,
+   "fetch_ok": 31,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -67157,17 +67162,17 @@
     1,
     1,
     1,
-    1,
     0,
+    1,
     1,
     1
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/AegeanWorks/TR-IPTV/main/tr-verified.m3u": {
-   "runs": 30,
-   "fetch_ok": 30,
+   "runs": 31,
+   "fetch_ok": 31,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -67175,7 +67180,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/nexonic-technologies/nexonic-iptv/HEAD/playlists/categories/news.m3u": {
    "runs": 15,
@@ -67202,8 +67207,8 @@
    "last_run": 1798153488
   },
   "https://raw.githubusercontent.com/umutderler66/turkiye-iptv-m3u-m3u8/main/kanallar.m3u": {
-   "runs": 29,
-   "fetch_ok": 29,
+   "runs": 30,
+   "fetch_ok": 30,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -67211,11 +67216,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/umutderler66/turkiye-iptv-m3u-m3u8/main/kanallar.m3u8": {
-   "runs": 29,
-   "fetch_ok": 29,
+   "runs": 30,
+   "fetch_ok": 30,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -67223,11 +67228,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/umutderler66/turkiye-iptv-m3u-m3u8/main/cocuk.m3u": {
-   "runs": 29,
-   "fetch_ok": 29,
+   "runs": 30,
+   "fetch_ok": 30,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -67235,11 +67240,11 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/umutderler66/turkiye-iptv-m3u-m3u8/main/cocuk.m3u8": {
-   "runs": 29,
-   "fetch_ok": 29,
+   "runs": 30,
+   "fetch_ok": 30,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -67247,10 +67252,22 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/umutderler66/turkiye-iptv-m3u-m3u8/main/top50.m3u": {
-   "runs": 29,
+   "runs": 30,
+   "fetch_ok": 30,
+   "fails_row": 0,
+   "zero_row": 0,
+   "q_until": 0,
+   "found": 49,
+   "alive": 0,
+   "alive_hist": [],
+   "kind": "auto",
+   "last_run": 1798322508
+  },
+  "https://raw.githubusercontent.com/umutderler66/turkiye-iptv-m3u-m3u8/main/top50.m3u8": {
+   "runs": 30,
    "fetch_ok": 29,
    "fails_row": 0,
    "zero_row": 0,
@@ -67259,19 +67276,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
-  },
-  "https://raw.githubusercontent.com/umutderler66/turkiye-iptv-m3u-m3u8/main/top50.m3u8": {
-   "runs": 29,
-   "fetch_ok": 28,
-   "fails_row": 0,
-   "zero_row": 0,
-   "q_until": 0,
-   "found": 49,
-   "alive": 0,
-   "alive_hist": [],
-   "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/ABDULLAH-GOKCEK/TR_IPTV_Otomasyon/main/tr_ulusal.m3u": {
    "runs": 6,
@@ -67407,15 +67412,14 @@
    "last_run": 1798153486
   },
   "https://raw.githubusercontent.com/ardo47/turk-iptv/main/benim-listem.m3u": {
-   "runs": 19,
-   "fetch_ok": 19,
+   "runs": 20,
+   "fetch_ok": 20,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
    "found": 196,
    "alive": 2,
    "alive_hist": [
-    1,
     2,
     2,
     2,
@@ -67424,10 +67428,11 @@
     2,
     6,
     1,
+    2,
     2
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/iptvmate/iptvchannels/HEAD/iptvmate.net_493.m3u8": {
    "runs": 2,
@@ -67526,8 +67531,8 @@
    "last_run": 1798153486
   },
   "https://raw.githubusercontent.com/haberizmahaber/radyogunes-turkiye-iptv-m3u/main/turkiye.m3u": {
-   "runs": 13,
-   "fetch_ok": 13,
+   "runs": 14,
+   "fetch_ok": 14,
    "fails_row": 0,
    "zero_row": 0,
    "q_until": 0,
@@ -67535,7 +67540,7 @@
    "alive": 0,
    "alive_hist": [],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322508
   },
   "https://raw.githubusercontent.com/IMAN-Py/open-tv-atlas/HEAD/playlists/tur/all.m3u": {
    "runs": 4,
@@ -67612,6 +67617,7 @@
     1,
     1,
     1,
+    1,
     1
    ],
    "kind": "auto",
@@ -67628,6 +67634,7 @@
    "alive_hist": [
     1,
     1,
+    1,
     1
    ],
    "kind": "auto",
@@ -67642,6 +67649,7 @@
    "found": 1442,
    "alive": 2,
    "alive_hist": [
+    2,
     2,
     2,
     2,
@@ -67666,20 +67674,21 @@
    "last_run": 1798291356
   },
   "https://raw.githubusercontent.com/CEVATK/turkiye-iptv/main/turkiye_15_kanal.m3u": {
-   "runs": 3,
-   "fetch_ok": 3,
+   "runs": 4,
+   "fetch_ok": 4,
    "fails_row": 0,
-   "zero_row": 3,
-   "q_until": 0,
+   "zero_row": 4,
+   "q_until": 1798582136,
    "found": 15,
    "alive": 0,
    "alive_hist": [
     0,
     0,
+    0,
     0
    ],
    "kind": "auto",
-   "last_run": 1798291356
+   "last_run": 1798322509
   },
   "https://raw.githubusercontent.com/hhdblog/TR/HEAD/hhd_tv.m3u": {
    "runs": 1,
@@ -67694,6 +67703,58 @@
    ],
    "kind": "auto",
    "last_run": 1798291358
+  },
+  "https://raw.githubusercontent.com/KaneenApp/NeuroSources/HEAD/trrr.m3u": {
+   "runs": 1,
+   "fetch_ok": 1,
+   "fails_row": 0,
+   "zero_row": 1,
+   "q_until": 0,
+   "found": 23,
+   "alive": 0,
+   "alive_hist": [
+    0
+   ],
+   "kind": "auto",
+   "last_run": 1798322510
+  },
+  "https://raw.githubusercontent.com/aditzan/test/HEAD/RO1.m3u": {
+   "runs": 1,
+   "fetch_ok": 1,
+   "fails_row": 0,
+   "zero_row": 0,
+   "q_until": 0,
+   "found": 86,
+   "alive": 0,
+   "alive_hist": [],
+   "kind": "auto",
+   "last_run": 1798322510
+  },
+  "https://raw.githubusercontent.com/VC5555/YZ/HEAD/1321.m3u": {
+   "runs": 1,
+   "fetch_ok": 1,
+   "fails_row": 0,
+   "zero_row": 0,
+   "q_until": 0,
+   "found": 121,
+   "alive": 0,
+   "alive_hist": [],
+   "kind": "auto",
+   "last_run": 1798322511
+  },
+  "https://raw.githubusercontent.com/niaoda/IPTV/HEAD/IPTV.m3u": {
+   "runs": 1,
+   "fetch_ok": 1,
+   "fails_row": 0,
+   "zero_row": 1,
+   "q_until": 0,
+   "found": 648,
+   "alive": 0,
+   "alive_hist": [
+    0
+   ],
+   "kind": "auto",
+   "last_run": 1798322511
   }
  }
 }
