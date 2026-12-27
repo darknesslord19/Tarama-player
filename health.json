@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-26T22:08:57Z",
+ "generated_at": "2026-12-27T06:04:49Z",
  "region": "github",
  "published": true,
  "guard": "kontroller geçti",
  "totals": {
-  "channels": 748,
-  "healthy_channels": 748,
-  "tested_urls": 2886,
+  "channels": 746,
+  "healthy_channels": 746,
+  "tested_urls": 2998,
   "deep_tested": 500,
   "status": {
-   "ok": 2489,
-   "dead": 160,
-   "unstable": 46,
-   "blocked": 191
+   "blocked": 199,
+   "ok": 2571,
+   "dead": 182,
+   "unstable": 46
   },
-  "candidates": 3994,
-  "quarantined": 1108,
-  "sources_ok": 259,
-  "sources_total": 284
+  "candidates": 3943,
+  "quarantined": 945,
+  "sources_ok": 202,
+  "sources_total": 225
  },
  "armored": {
   "channels": 0,
@@ -100,7 +100,7 @@
    "name": "Kanal 7",
    "group": "TR-ULUSAL",
    "status": "ok",
-   "score": 99,
+   "score": 100,
    "armored": false,
    "ok_sources": 6,
    "sources": 6
@@ -172,8 +172,8 @@
    "status": "ok",
    "score": 100,
    "armored": false,
-   "ok_sources": 4,
-   "sources": 4
+   "ok_sources": 6,
+   "sources": 6
   },
   {
    "id": "trtturk",
@@ -262,8 +262,8 @@
    "status": "ok",
    "score": 100,
    "armored": false,
-   "ok_sources": 3,
-   "sources": 3
+   "ok_sources": 4,
+   "sources": 4
   },
   {
    "id": "tv24",
@@ -282,8 +282,8 @@
    "status": "ok",
    "score": 73,
    "armored": false,
-   "ok_sources": 3,
-   "sources": 3
+   "ok_sources": 4,
+   "sources": 4
   },
   {
    "id": "bengutv",
@@ -380,7 +380,7 @@
    "name": "24 STAR TV",
    "group": "TR-ULUSAL",
    "status": "ok",
-   "score": 98,
+   "score": 97,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -390,7 +390,7 @@
    "name": "26 ATV",
    "group": "TR-ULUSAL",
    "status": "ok",
-   "score": 94,
+   "score": 95,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -410,7 +410,7 @@
    "name": "ATV ALANYA",
    "group": "TR-ULUSAL",
    "status": "ok",
-   "score": 100,
+   "score": 98,
    "armored": false,
    "ok_sources": 3,
    "sources": 3
@@ -436,11 +436,11 @@
    "sources": 1
   },
   {
-   "id": "x-atvtr",
-   "name": "ATV TR",
+   "id": "x-cdn",
+   "name": "CDN",
    "group": "TR-ULUSAL",
    "status": "ok",
-   "score": 73,
+   "score": 84,
    "armored": false,
    "ok_sources": 2,
    "sources": 2
@@ -496,6 +496,16 @@
    "sources": 1
   },
   {
+   "id": "x-ndr",
+   "name": "NDR",
+   "group": "TR-ULUSAL",
+   "status": "ok",
+   "score": 92,
+   "armored": false,
+   "ok_sources": 1,
+   "sources": 1
+  },
+  {
    "id": "x-trastarturk",
    "name": "TR A-STAR TURK",
    "group": "TR-ULUSAL",
@@ -536,11 +546,31 @@
    "sources": 2
   },
   {
+   "id": "x-trtrtavaz",
+   "name": "TR TRT AVAZ",
+   "group": "TR-ULUSAL",
+   "status": "ok",
+   "score": 73,
+   "armored": false,
+   "ok_sources": 1,
+   "sources": 1
+  },
+  {
+   "id": "x-trtrtmzk",
+   "name": "TR TRT M Z K",
+   "group": "TR-ULUSAL",
+   "status": "ok",
+   "score": 80,
+   "armored": false,
+   "ok_sources": 1,
+   "sources": 1
+  },
+  {
    "id": "x-trtrttrk",
    "name": "TR TRT T RK",
    "group": "TR-ULUSAL",
    "status": "ok",
-   "score": 92,
+   "score": 91,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -620,7 +650,7 @@
    "name": "TRT TR",
    "group": "TR-ULUSAL",
    "status": "ok",
-   "score": 86,
+   "score": 91,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -640,7 +670,7 @@
    "name": "TRT TURK TR",
    "group": "TR-ULUSAL",
    "status": "ok",
-   "score": 86,
+   "score": 91,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -690,7 +720,7 @@
    "name": "TV8 İNT",
    "group": "TR-ULUSAL",
    "status": "ok",
-   "score": 96,
+   "score": 97,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -972,8 +1002,8 @@
    "status": "ok",
    "score": 100,
    "armored": false,
-   "ok_sources": 3,
-   "sources": 3
+   "ok_sources": 4,
+   "sources": 4
   },
   {
    "id": "akittv",
@@ -982,8 +1012,8 @@
    "status": "ok",
    "score": 98,
    "armored": false,
-   "ok_sources": 3,
-   "sources": 3
+   "ok_sources": 4,
+   "sources": 4
   },
   {
    "id": "liderhaber",
@@ -992,18 +1022,8 @@
    "status": "ok",
    "score": 100,
    "armored": false,
-   "ok_sources": 4,
-   "sources": 4
-  },
-  {
-   "id": "finansturk",
-   "name": "Finanstürk",
-   "group": "TR-HABER",
-   "status": "ok",
-   "score": 98,
-   "armored": false,
-   "ok_sources": 4,
-   "sources": 4
+   "ok_sources": 5,
+   "sources": 5
   },
   {
    "id": "olayturk",
@@ -1020,7 +1040,7 @@
    "name": "Türk Haber",
    "group": "TR-HABER",
    "status": "ok",
-   "score": 99,
+   "score": 100,
    "armored": false,
    "ok_sources": 6,
    "sources": 6
@@ -1050,7 +1070,7 @@
    "name": "A HABER TR",
    "group": "TR-HABER",
    "status": "ok",
-   "score": 87,
+   "score": 91,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -1106,41 +1126,11 @@
    "sources": 1
   },
   {
-   "id": "x-cnbcarabia",
-   "name": "CNBC ARABIA",
-   "group": "TR-HABER",
-   "status": "ok",
-   "score": 100,
-   "armored": false,
-   "ok_sources": 1,
-   "sources": 1
-  },
-  {
-   "id": "x-cnbcnews",
-   "name": "CNBC NEWS",
-   "group": "TR-HABER",
-   "status": "ok",
-   "score": 99,
-   "armored": false,
-   "ok_sources": 1,
-   "sources": 1
-  },
-  {
    "id": "x-cnnturkhaber",
    "name": "CNN TURK HABER",
    "group": "TR-HABER",
    "status": "ok",
    "score": 69,
-   "armored": false,
-   "ok_sources": 1,
-   "sources": 1
-  },
-  {
-   "id": "x-dha",
-   "name": "DHA",
-   "group": "TR-HABER",
-   "status": "ok",
-   "score": 57,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -1170,7 +1160,7 @@
    "name": "FRANCE 24 ENGLISH",
    "group": "TR-HABER",
    "status": "unstable",
-   "score": 45,
+   "score": 44,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -1260,7 +1250,7 @@
    "name": "HABER RIZE TV",
    "group": "TR-HABER",
    "status": "ok",
-   "score": 93,
+   "score": 98,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -1290,7 +1280,7 @@
    "name": "HABER TURK 1280 720",
    "group": "TR-HABER",
    "status": "ok",
-   "score": 73,
+   "score": 72,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -1346,6 +1336,16 @@
    "sources": 2
   },
   {
+   "id": "x-kudustv",
+   "name": "KUDÜS TV",
+   "group": "TR-HABER",
+   "status": "ok",
+   "score": 93,
+   "armored": false,
+   "ok_sources": 2,
+   "sources": 2
+  },
+  {
    "id": "x-lifetvtr",
    "name": "LIFETV TR",
    "group": "TR-HABER",
@@ -1380,7 +1380,7 @@
    "name": "MK TV",
    "group": "TR-HABER",
    "status": "ok",
-   "score": 98,
+   "score": 96,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -1390,30 +1390,10 @@
    "name": "NTV HABER",
    "group": "TR-HABER",
    "status": "ok",
-   "score": 73,
+   "score": 88,
    "armored": false,
-   "ok_sources": 4,
-   "sources": 4
-  },
-  {
-   "id": "x-skynews",
-   "name": "SKY NEWS",
-   "group": "TR-HABER",
-   "status": "ok",
-   "score": 93,
-   "armored": false,
-   "ok_sources": 1,
-   "sources": 1
-  },
-  {
-   "id": "x-skynewsarabia",
-   "name": "SKY NEWS ARABIA",
-   "group": "TR-HABER",
-   "status": "ok",
-   "score": 100,
-   "armored": false,
-   "ok_sources": 1,
-   "sources": 1
+   "ok_sources": 6,
+   "sources": 6
   },
   {
    "id": "x-tbmmtvhaber",
@@ -1444,6 +1424,16 @@
    "armored": false,
    "ok_sources": 6,
    "sources": 6
+  },
+  {
+   "id": "x-trahaber",
+   "name": "TR A HABER",
+   "group": "TR-HABER",
+   "status": "ok",
+   "score": 70,
+   "armored": false,
+   "ok_sources": 1,
+   "sources": 1
   },
   {
    "id": "x-trcnnturk",
@@ -1482,8 +1472,8 @@
    "status": "ok",
    "score": 69,
    "armored": false,
-   "ok_sources": 1,
-   "sources": 1
+   "ok_sources": 2,
+   "sources": 2
   },
   {
    "id": "x-trtrthaber",
@@ -1504,6 +1494,16 @@
    "armored": false,
    "ok_sources": 2,
    "sources": 2
+  },
+  {
+   "id": "x-yoltv",
+   "name": "YOL TV",
+   "group": "TR-HABER",
+   "status": "ok",
+   "score": 98,
+   "armored": false,
+   "ok_sources": 1,
+   "sources": 1
   },
   {
    "id": "tjktv",
@@ -1532,8 +1532,8 @@
    "status": "ok",
    "score": 100,
    "armored": false,
-   "ok_sources": 5,
-   "sources": 5
+   "ok_sources": 6,
+   "sources": 6
   },
   {
    "id": "aspor",
@@ -1560,7 +1560,7 @@
    "name": "FB TV",
    "group": "TR-SPOR",
    "status": "ok",
-   "score": 100,
+   "score": 99,
    "armored": false,
    "ok_sources": 6,
    "sources": 6
@@ -1570,7 +1570,7 @@
    "name": "GS TV",
    "group": "TR-SPOR",
    "status": "ok",
-   "score": 74,
+   "score": 90,
    "armored": false,
    "ok_sources": 6,
    "sources": 6
@@ -1626,16 +1626,6 @@
    "sources": 1
   },
   {
-   "id": "x-asport",
-   "name": "A SPORT",
-   "group": "TR-SPOR",
-   "status": "ok",
-   "score": 73,
-   "armored": false,
-   "ok_sources": 1,
-   "sources": 1
-  },
-  {
    "id": "x-bgdiemaspor1",
    "name": "BG DIEMA SPOR 1",
    "group": "TR-SPOR",
@@ -1670,7 +1660,7 @@
    "name": "CBC SPORT",
    "group": "TR-SPOR",
    "status": "ok",
-   "score": 90,
+   "score": 92,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -1730,10 +1720,10 @@
    "name": "SPOR SMART",
    "group": "TR-SPOR",
    "status": "ok",
-   "score": 73,
+   "score": 85,
    "armored": false,
-   "ok_sources": 1,
-   "sources": 1
+   "ok_sources": 2,
+   "sources": 2
   },
   {
    "id": "x-sporsmart2",
@@ -1742,8 +1732,8 @@
    "status": "ok",
    "score": 91,
    "armored": false,
-   "ok_sources": 3,
-   "sources": 3
+   "ok_sources": 5,
+   "sources": 5
   },
   {
    "id": "x-sporsportstv",
@@ -1780,7 +1770,7 @@
    "name": "SPORT FISHING TV",
    "group": "TR-SPOR",
    "status": "ok",
-   "score": 93,
+   "score": 100,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -1890,7 +1880,7 @@
    "name": "TJK 2",
    "group": "TR-SPOR",
    "status": "unstable",
-   "score": 52,
+   "score": 53,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -1906,24 +1896,34 @@
    "sources": 1
   },
   {
+   "id": "x-traspor",
+   "name": "TR A SPOR",
+   "group": "TR-SPOR",
+   "status": "ok",
+   "score": 82,
+   "armored": false,
+   "ok_sources": 1,
+   "sources": 1
+  },
+  {
    "id": "x-trsporsmart",
    "name": "TR SPOR SMART",
    "group": "TR-SPOR",
    "status": "ok",
    "score": 69,
    "armored": false,
-   "ok_sources": 1,
-   "sources": 1
+   "ok_sources": 2,
+   "sources": 2
   },
   {
    "id": "x-trtrtspor",
    "name": "TR TRT SPOR",
    "group": "TR-SPOR",
    "status": "ok",
-   "score": 69,
+   "score": 78,
    "armored": false,
-   "ok_sources": 2,
-   "sources": 2
+   "ok_sources": 3,
+   "sources": 3
   },
   {
    "id": "x-trtrtspor2",
@@ -1940,7 +1940,7 @@
    "name": "TR TRT SPOR YILDIZ",
    "group": "TR-SPOR",
    "status": "ok",
-   "score": 81,
+   "score": 91,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -1960,7 +1960,7 @@
    "name": "TRT SPOR YILDIZ TR",
    "group": "TR-SPOR",
    "status": "ok",
-   "score": 86,
+   "score": 91,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -1982,8 +1982,8 @@
    "status": "ok",
    "score": 93,
    "armored": false,
-   "ok_sources": 1,
-   "sources": 1
+   "ok_sources": 2,
+   "sources": 2
   },
   {
    "id": "x-yenimalatyaspor",
@@ -2066,16 +2066,6 @@
    "sources": 2
   },
   {
-   "id": "trtgenc",
-   "name": "TRT Genç",
-   "group": "TR-ÇOCUK",
-   "status": "ok",
-   "score": 83,
-   "armored": false,
-   "ok_sources": 3,
-   "sources": 3
-  },
-  {
    "id": "trteba",
    "name": "TRT EBA",
    "group": "TR-ÇOCUK",
@@ -2101,16 +2091,6 @@
    "group": "TR-ÇOCUK",
    "status": "ok",
    "score": 69,
-   "armored": false,
-   "ok_sources": 1,
-   "sources": 1
-  },
-  {
-   "id": "x-cartoonnetworktr",
-   "name": "CARTOON NETWORK TR",
-   "group": "TR-ÇOCUK",
-   "status": "ok",
-   "score": 73,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -2302,8 +2282,8 @@
    "status": "ok",
    "score": 73,
    "armored": false,
-   "ok_sources": 2,
-   "sources": 2
+   "ok_sources": 3,
+   "sources": 3
   },
   {
    "id": "x-sonycocuk",
@@ -2396,6 +2376,16 @@
    "sources": 1
   },
   {
+   "id": "x-trtebailkokul",
+   "name": "TRT EBA ILKOKUL",
+   "group": "TR-ÇOCUK",
+   "status": "ok",
+   "score": 87,
+   "armored": false,
+   "ok_sources": 1,
+   "sources": 1
+  },
+  {
    "id": "x-trtebaortaokul",
    "name": "TRT EBA ORTAOKUL",
    "group": "TR-ÇOCUK",
@@ -2420,7 +2410,7 @@
    "name": "TRT ÇOCUK EKSTRA",
    "group": "TR-ÇOCUK",
    "status": "ok",
-   "score": 90,
+   "score": 91,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -2430,7 +2420,7 @@
    "name": "ÇOCUK",
    "group": "TR-ÇOCUK",
    "status": "ok",
-   "score": 71,
+   "score": 73,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -2570,17 +2560,7 @@
    "name": "DISCOVERY ID",
    "group": "TR-BELGESEL",
    "status": "ok",
-   "score": 71,
-   "armored": false,
-   "ok_sources": 1,
-   "sources": 1
-  },
-  {
-   "id": "x-dmaxtr",
-   "name": "DMAX TR",
-   "group": "TR-BELGESEL",
-   "status": "ok",
-   "score": 73,
+   "score": 72,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -2590,7 +2570,7 @@
    "name": "ED STAFFORD",
    "group": "TR-BELGESEL",
    "status": "ok",
-   "score": 96,
+   "score": 97,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -2616,21 +2596,11 @@
    "sources": 1
   },
   {
-   "id": "x-gurmetv",
-   "name": "GURME TV",
-   "group": "TR-BELGESEL",
-   "status": "ok",
-   "score": 93,
-   "armored": false,
-   "ok_sources": 1,
-   "sources": 1
-  },
-  {
    "id": "x-investigationdiscovery",
    "name": "INVESTIGATION DISCOVERY",
    "group": "TR-BELGESEL",
    "status": "ok",
-   "score": 92,
+   "score": 98,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -2660,17 +2630,7 @@
    "name": "SAĞLIK CHANNEL",
    "group": "TR-BELGESEL",
    "status": "ok",
-   "score": 90,
-   "armored": false,
-   "ok_sources": 1,
-   "sources": 1
-  },
-  {
-   "id": "x-tarihtv",
-   "name": "TARİH TV",
-   "group": "TR-BELGESEL",
-   "status": "ok",
-   "score": 94,
+   "score": 93,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -2690,7 +2650,7 @@
    "name": "YABAN TV",
    "group": "TR-BELGESEL",
    "status": "ok",
-   "score": 66,
+   "score": 72,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -2780,7 +2740,7 @@
    "name": "301 KRAL TV",
    "group": "TR-MÜZİK",
    "status": "ok",
-   "score": 98,
+   "score": 97,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -2800,7 +2760,7 @@
    "name": "4TÜRK POP TV",
    "group": "TR-MÜZİK",
    "status": "ok",
-   "score": 98,
+   "score": 100,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -2818,6 +2778,16 @@
   {
    "id": "x-arabesk",
    "name": "ARABESK",
+   "group": "TR-MÜZİK",
+   "status": "ok",
+   "score": 90,
+   "armored": false,
+   "ok_sources": 1,
+   "sources": 1
+  },
+  {
+   "id": "x-arabesktv",
+   "name": "ARABESK TV",
    "group": "TR-MÜZİK",
    "status": "ok",
    "score": 90,
@@ -2876,21 +2846,21 @@
    "sources": 1
   },
   {
-   "id": "x-damarturktv",
-   "name": "DAMAR TÜRK TV",
+   "id": "x-damartv",
+   "name": "DAMAR TV",
    "group": "TR-MÜZİK",
    "status": "ok",
-   "score": 92,
+   "score": 90,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
   },
   {
-   "id": "x-dost",
-   "name": "DOST",
+   "id": "x-damarturktv",
+   "name": "DAMAR TÜRK TV",
    "group": "TR-MÜZİK",
    "status": "ok",
-   "score": 90,
+   "score": 93,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -2910,17 +2880,7 @@
    "name": "EKINTÜRK",
    "group": "TR-MÜZİK",
    "status": "ok",
-   "score": 92,
-   "armored": false,
-   "ok_sources": 1,
-   "sources": 1
-  },
-  {
-   "id": "x-ezo",
-   "name": "EZO",
-   "group": "TR-MÜZİK",
-   "status": "ok",
-   "score": 90,
+   "score": 96,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -2940,17 +2900,7 @@
    "name": "FORA MÜZIK",
    "group": "TR-MÜZİK",
    "status": "ok",
-   "score": 93,
-   "armored": false,
-   "ok_sources": 1,
-   "sources": 1
-  },
-  {
-   "id": "x-guclutv",
-   "name": "GÜÇLÜ TV",
-   "group": "TR-MÜZİK",
-   "status": "ok",
-   "score": 90,
+   "score": 100,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -3190,7 +3140,7 @@
    "name": "NR1 TURK TR",
    "group": "TR-MÜZİK",
    "status": "ok",
-   "score": 87,
+   "score": 91,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -3280,7 +3230,7 @@
    "name": "POWER SLOW",
    "group": "TR-MÜZİK",
    "status": "ok",
-   "score": 98,
+   "score": 97,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -3290,7 +3240,7 @@
    "name": "POWER TV TURQUÍA",
    "group": "TR-MÜZİK",
    "status": "ok",
-   "score": 99,
+   "score": 100,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -3320,7 +3270,7 @@
    "name": "POWERTURK TAPTAZE",
    "group": "TR-MÜZİK",
    "status": "ok",
-   "score": 100,
+   "score": 99,
    "armored": false,
    "ok_sources": 6,
    "sources": 6
@@ -3350,7 +3300,7 @@
    "name": "SLOW KARADENİZ TV",
    "group": "TR-MÜZİK",
    "status": "ok",
-   "score": 99,
+   "score": 100,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -3370,7 +3320,7 @@
    "name": "TE TV",
    "group": "TR-MÜZİK",
    "status": "ok",
-   "score": 98,
+   "score": 97,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -3392,18 +3342,8 @@
    "status": "ok",
    "score": 90,
    "armored": false,
-   "ok_sources": 1,
-   "sources": 1
-  },
-  {
-   "id": "x-toppop",
-   "name": "TOPPOP",
-   "group": "TR-MÜZİK",
-   "status": "ok",
-   "score": 90,
-   "armored": false,
-   "ok_sources": 1,
-   "sources": 1
+   "ok_sources": 2,
+   "sources": 2
   },
   {
    "id": "x-trdreamturk",
@@ -3526,16 +3466,6 @@
    "sources": 1
   },
   {
-   "id": "x-kudustv",
-   "name": "KUDÜS TV",
-   "group": "TR-DİNİ",
-   "status": "ok",
-   "score": 92,
-   "armored": false,
-   "ok_sources": 2,
-   "sources": 2
-  },
-  {
    "id": "x-mukabeletv",
    "name": "MUKABELE TV",
    "group": "TR-DİNİ",
@@ -3570,10 +3500,10 @@
    "name": "TRT DIYANET",
    "group": "TR-DİNİ",
    "status": "ok",
-   "score": 73,
+   "score": 88,
    "armored": false,
-   "ok_sources": 5,
-   "sources": 5
+   "ok_sources": 6,
+   "sources": 6
   },
   {
    "id": "x-vavtvaile",
@@ -3776,6 +3706,16 @@
    "sources": 1
   },
   {
+   "id": "x-1mus",
+   "name": "1 MUS",
+   "group": "TR-YEREL",
+   "status": "ok",
+   "score": 98,
+   "armored": false,
+   "ok_sources": 1,
+   "sources": 1
+  },
+  {
    "id": "x-204muglaturk",
    "name": "204 MUĞLA TÜRK",
    "group": "TR-YEREL",
@@ -3800,7 +3740,7 @@
    "name": "ADA TV",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 85,
+   "score": 86,
    "armored": false,
    "ok_sources": 2,
    "sources": 2
@@ -3821,6 +3761,16 @@
    "group": "TR-YEREL",
    "status": "ok",
    "score": 69,
+   "armored": false,
+   "ok_sources": 1,
+   "sources": 1
+  },
+  {
+   "id": "x-afyonturk",
+   "name": "AFYON TURK",
+   "group": "TR-YEREL",
+   "status": "ok",
+   "score": 75,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -3850,7 +3800,7 @@
    "name": "ALANYA TV ANTALYA 07",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 100,
+   "score": 98,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -3870,7 +3820,17 @@
    "name": "ALTAS TV ORDU",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 84,
+   "score": 86,
+   "armored": false,
+   "ok_sources": 1,
+   "sources": 1
+  },
+  {
+   "id": "x-anadoludernek",
+   "name": "ANADOLU DERNEK",
+   "group": "TR-YEREL",
+   "status": "ok",
+   "score": 71,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -3930,7 +3890,7 @@
    "name": "ARMA TV",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 90,
+   "score": 89,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -3990,7 +3950,7 @@
    "name": "BRT 1",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 88,
+   "score": 89,
    "armored": false,
    "ok_sources": 2,
    "sources": 2
@@ -4000,7 +3960,7 @@
    "name": "BRT 2",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 88,
+   "score": 89,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -4030,7 +3990,7 @@
    "name": "BURSA AS TV",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 99,
+   "score": 98,
    "armored": false,
    "ok_sources": 2,
    "sources": 2
@@ -4060,7 +4020,7 @@
    "name": "CEM TV",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 93,
+   "score": 94,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -4170,7 +4130,7 @@
    "name": "E TV MANISA 45",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 57,
+   "score": 59,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -4201,6 +4161,16 @@
    "group": "TR-YEREL",
    "status": "ok",
    "score": 98,
+   "armored": false,
+   "ok_sources": 1,
+   "sources": 1
+  },
+  {
+   "id": "x-egeilegaga",
+   "name": "EGE ILE GAGA",
+   "group": "TR-YEREL",
+   "status": "ok",
+   "score": 68,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -4240,7 +4210,7 @@
    "name": "ERCIS TV VAN 65",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 73,
+   "score": 77,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -4300,7 +4270,7 @@
    "name": "ETV MANISA",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 88,
+   "score": 90,
    "armored": false,
    "ok_sources": 4,
    "sources": 4
@@ -4310,7 +4280,7 @@
    "name": "ETVMANISA TR",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 63,
+   "score": 65,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -4320,7 +4290,7 @@
    "name": "EZO TV",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 90,
+   "score": 89,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -4360,7 +4330,7 @@
    "name": "GENC SMS TV",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 90,
+   "score": 89,
    "armored": false,
    "ok_sources": 2,
    "sources": 2
@@ -4377,10 +4347,20 @@
   },
   {
    "id": "x-guneydogutv",
-   "name": "GUNEYDOGU TV",
+   "name": "GUNEY DOGU TV",
    "group": "TR-YEREL",
    "status": "ok",
    "score": 73,
+   "armored": false,
+   "ok_sources": 1,
+   "sources": 1
+  },
+  {
+   "id": "x-guneydogu",
+   "name": "GUNEYDOGU",
+   "group": "TR-YEREL",
+   "status": "ok",
+   "score": 81,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -4440,7 +4420,7 @@
    "name": "ICELTV TR",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 74,
+   "score": 75,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -4570,7 +4550,7 @@
    "name": "KANAL 34",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 95,
+   "score": 98,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -4580,7 +4560,7 @@
    "name": "KANAL 42 KONYA",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 92,
+   "score": 79,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -4650,7 +4630,7 @@
    "name": "KANAL SİM",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 85,
+   "score": 86,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -4660,7 +4640,7 @@
    "name": "KANAL T",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 88,
+   "score": 89,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -4670,7 +4650,7 @@
    "name": "KANAL URFA",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 92,
+   "score": 93,
    "armored": false,
    "ok_sources": 6,
    "sources": 6
@@ -4710,7 +4690,7 @@
    "name": "KANAL12 TR",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 97,
+   "score": 96,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -4720,7 +4700,7 @@
    "name": "KANAL15 TR",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 97,
+   "score": 96,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -4730,7 +4710,7 @@
    "name": "KANAL23 TR",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 97,
+   "score": 96,
    "armored": false,
    "ok_sources": 2,
    "sources": 2
@@ -4740,7 +4720,7 @@
    "name": "KANAL26 TR",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 97,
+   "score": 96,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -4760,7 +4740,7 @@
    "name": "KANAL33 TR",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 72,
+   "score": 73,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -4820,7 +4800,7 @@
    "name": "KAYSERI KENT TV",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 62,
+   "score": 67,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -4867,10 +4847,10 @@
   },
   {
    "id": "x-kibrisgenctv",
-   "name": "KIBRIS GENÇ TV",
+   "name": "KIBRIS GENC TV",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 88,
+   "score": 89,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -4891,6 +4871,16 @@
    "group": "TR-YEREL",
    "status": "ok",
    "score": 69,
+   "armored": false,
+   "ok_sources": 1,
+   "sources": 1
+  },
+  {
+   "id": "x-kontv",
+   "name": "KON TV",
+   "group": "TR-YEREL",
+   "status": "ok",
+   "score": 90,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -5080,7 +5070,7 @@
    "name": "MUĞLA TÜRK TV",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 97,
+   "score": 98,
    "armored": false,
    "ok_sources": 3,
    "sources": 3
@@ -5110,7 +5100,7 @@
    "name": "ORDU ALTAŞ TV",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 97,
+   "score": 98,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -5170,7 +5160,7 @@
    "name": "RTG INT",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 75,
+   "score": 85,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -5570,7 +5560,7 @@
    "name": "TV 2020",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 85,
+   "score": 86,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -5590,7 +5580,7 @@
    "name": "TV 3 AFYONKARAHİSAR",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 97,
+   "score": 96,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -5620,7 +5610,7 @@
    "name": "TV 52",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 97,
+   "score": 98,
    "armored": false,
    "ok_sources": 5,
    "sources": 5
@@ -5680,7 +5670,7 @@
    "name": "TV52 TR",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 72,
+   "score": 73,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -5732,15 +5722,15 @@
    "status": "ok",
    "score": 100,
    "armored": false,
-   "ok_sources": 4,
-   "sources": 4
+   "ok_sources": 3,
+   "sources": 3
   },
   {
    "id": "x-vivaistanbulil",
    "name": "VIVA ISTANBUL IL",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 92,
+   "score": 93,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -5800,7 +5790,7 @@
    "name": "İZMİR TIME 35 TV",
    "group": "TR-YEREL",
    "status": "ok",
-   "score": 99,
+   "score": 100,
    "armored": false,
    "ok_sources": 2,
    "sources": 2
@@ -5880,7 +5870,7 @@
    "name": "ADSIZ",
    "group": "TR-DİĞER",
    "status": "ok",
-   "score": 95,
+   "score": 100,
    "armored": false,
    "ok_sources": 3,
    "sources": 3
@@ -5916,24 +5906,24 @@
    "sources": 2
   },
   {
-   "id": "x-alarabiya",
-   "name": "AL ARABIYA",
-   "group": "TR-DİĞER",
-   "status": "ok",
-   "score": 100,
-   "armored": false,
-   "ok_sources": 1,
-   "sources": 1
-  },
-  {
    "id": "x-aljazeera",
    "name": "AL JAZEERA",
    "group": "TR-DİĞER",
    "status": "ok",
    "score": 100,
    "armored": false,
-   "ok_sources": 3,
-   "sources": 3
+   "ok_sources": 2,
+   "sources": 2
+  },
+  {
+   "id": "x-alqanat9",
+   "name": "AL QANAT 9",
+   "group": "TR-DİĞER",
+   "status": "ok",
+   "score": 94,
+   "armored": false,
+   "ok_sources": 1,
+   "sources": 1
   },
   {
    "id": "x-albkorca",
@@ -5950,7 +5940,7 @@
    "name": "ALFÖLDTV",
    "group": "TR-DİĞER",
    "status": "ok",
-   "score": 98,
+   "score": 96,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -5980,7 +5970,7 @@
    "name": "ALTAS TV",
    "group": "TR-DİĞER",
    "status": "ok",
-   "score": 97,
+   "score": 98,
    "armored": false,
    "ok_sources": 6,
    "sources": 6
@@ -6020,7 +6010,7 @@
    "name": "ARB GÜNƏŞ",
    "group": "TR-DİĞER",
    "status": "ok",
-   "score": 84,
+   "score": 78,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -6056,16 +6046,6 @@
    "sources": 1
   },
   {
-   "id": "x-avafamily",
-   "name": "AVA FAMİLY",
-   "group": "TR-DİĞER",
-   "status": "ok",
-   "score": 93,
-   "armored": false,
-   "ok_sources": 1,
-   "sources": 1
-  },
-  {
    "id": "x-babyfirst",
    "name": "BABYFIRST",
    "group": "TR-DİĞER",
@@ -6080,7 +6060,7 @@
    "name": "BALKAN TÜRK",
    "group": "TR-DİĞER",
    "status": "ok",
-   "score": 95,
+   "score": 98,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -6100,7 +6080,7 @@
    "name": "BEGEN TV",
    "group": "TR-DİĞER",
    "status": "ok",
-   "score": 99,
+   "score": 100,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -6150,7 +6130,7 @@
    "name": "BRÜKSEL TÜRK",
    "group": "TR-DİĞER",
    "status": "ok",
-   "score": 97,
+   "score": 98,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -6200,27 +6180,17 @@
    "name": "CHUNKS",
    "group": "TR-DİĞER",
    "status": "ok",
-   "score": 97,
+   "score": 98,
    "armored": false,
    "ok_sources": 2,
    "sources": 2
-  },
-  {
-   "id": "x-cnews",
-   "name": "CNEWS",
-   "group": "TR-DİĞER",
-   "status": "ok",
-   "score": 100,
-   "armored": false,
-   "ok_sources": 1,
-   "sources": 1
   },
   {
    "id": "x-cnnturk720x576",
    "name": "CNNTÜRK 720X576",
    "group": "TR-DİĞER",
    "status": "ok",
-   "score": 72,
+   "score": 73,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -6266,6 +6236,26 @@
    "sources": 1
   },
   {
+   "id": "x-dss",
+   "name": "D SS",
+   "group": "TR-DİĞER",
+   "status": "ok",
+   "score": 98,
+   "armored": false,
+   "ok_sources": 1,
+   "sources": 1
+  },
+  {
+   "id": "x-dgntv",
+   "name": "D Ğ N TV",
+   "group": "TR-DİĞER",
+   "status": "ok",
+   "score": 67,
+   "armored": false,
+   "ok_sources": 1,
+   "sources": 1
+  },
+  {
    "id": "x-dcb9a20ac723e33fcebf438d6bc98bc2",
    "name": "DCB9A20AC723E33FCEBF438D6BC98BC2",
    "group": "TR-DİĞER",
@@ -6276,11 +6266,11 @@
    "sources": 1
   },
   {
-   "id": "x-dwenglish",
-   "name": "DW ENGLISH",
+   "id": "x-dost",
+   "name": "DOST",
    "group": "TR-DİĞER",
    "status": "ok",
-   "score": 100,
+   "score": 90,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -6330,7 +6320,7 @@
    "name": "EL PINGÜINO TV",
    "group": "TR-DİĞER",
    "status": "ok",
-   "score": 100,
+   "score": 99,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -6380,17 +6370,7 @@
    "name": "ESTV TR",
    "group": "TR-DİĞER",
    "status": "ok",
-   "score": 96,
-   "armored": false,
-   "ok_sources": 1,
-   "sources": 1
-  },
-  {
-   "id": "x-euronewsen",
-   "name": "EURONEWS EN",
-   "group": "TR-DİĞER",
-   "status": "ok",
-   "score": 93,
+   "score": 95,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -6401,6 +6381,16 @@
    "group": "TR-DİĞER",
    "status": "ok",
    "score": 98,
+   "armored": false,
+   "ok_sources": 1,
+   "sources": 1
+  },
+  {
+   "id": "x-ezo",
+   "name": "EZO",
+   "group": "TR-DİĞER",
+   "status": "ok",
+   "score": 90,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -6424,36 +6414,6 @@
    "armored": false,
    "ok_sources": 6,
    "sources": 6
-  },
-  {
-   "id": "x-france24ar",
-   "name": "FRANCE 24 AR",
-   "group": "TR-DİĞER",
-   "status": "ok",
-   "score": 100,
-   "armored": false,
-   "ok_sources": 1,
-   "sources": 1
-  },
-  {
-   "id": "x-france24en",
-   "name": "FRANCE 24 EN",
-   "group": "TR-DİĞER",
-   "status": "ok",
-   "score": 100,
-   "armored": false,
-   "ok_sources": 1,
-   "sources": 1
-  },
-  {
-   "id": "x-france24fr",
-   "name": "FRANCE 24 FR",
-   "group": "TR-DİĞER",
-   "status": "ok",
-   "score": 100,
-   "armored": false,
-   "ok_sources": 1,
-   "sources": 1
   },
   {
    "id": "x-fixtv",
@@ -6480,7 +6440,7 @@
    "name": "GRT",
    "group": "TR-DİĞER",
    "status": "ok",
-   "score": 99,
+   "score": 97,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -6494,6 +6454,36 @@
    "armored": false,
    "ok_sources": 3,
    "sources": 3
+  },
+  {
+   "id": "x-gurmetv",
+   "name": "GURME TV",
+   "group": "TR-DİĞER",
+   "status": "ok",
+   "score": 93,
+   "armored": false,
+   "ok_sources": 1,
+   "sources": 1
+  },
+  {
+   "id": "x-guclutv",
+   "name": "GÜÇLÜ TV",
+   "group": "TR-DİĞER",
+   "status": "ok",
+   "score": 90,
+   "armored": false,
+   "ok_sources": 1,
+   "sources": 1
+  },
+  {
+   "id": "x-halalondon",
+   "name": "HALA LONDON",
+   "group": "TR-DİĞER",
+   "status": "unstable",
+   "score": 45,
+   "armored": false,
+   "ok_sources": 1,
+   "sources": 1
   },
   {
    "id": "x-halk480",
@@ -6510,7 +6500,7 @@
    "name": "HIDABROOT 97",
    "group": "TR-DİĞER",
    "status": "ok",
-   "score": 99,
+   "score": 100,
    "armored": false,
    "ok_sources": 2,
    "sources": 2
@@ -6520,7 +6510,7 @@
    "name": "HOÇWAN TV",
    "group": "TR-DİĞER",
    "status": "ok",
-   "score": 91,
+   "score": 96,
    "armored": false,
    "ok_sources": 2,
    "sources": 2
@@ -6700,7 +6690,7 @@
    "name": "KANALV TR",
    "group": "TR-DİĞER",
    "status": "ok",
-   "score": 97,
+   "score": 95,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -6710,7 +6700,7 @@
    "name": "KARDELEN TV",
    "group": "TR-DİĞER",
    "status": "ok",
-   "score": 73,
+   "score": 78,
    "armored": false,
    "ok_sources": 3,
    "sources": 3
@@ -6820,10 +6810,10 @@
    "name": "LOVE NATURE",
    "group": "TR-DİĞER",
    "status": "ok",
-   "score": 100,
+   "score": 95,
    "armored": false,
-   "ok_sources": 2,
-   "sources": 2
+   "ok_sources": 1,
+   "sources": 1
   },
   {
    "id": "x-luystv",
@@ -6840,7 +6830,7 @@
    "name": "LÓVERSENY KÖZVETÍTÉS",
    "group": "TR-DİĞER",
    "status": "ok",
-   "score": 91,
+   "score": 92,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -6850,7 +6840,7 @@
    "name": "MANAS TV",
    "group": "TR-DİĞER",
    "status": "ok",
-   "score": 97,
+   "score": 98,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -6860,7 +6850,7 @@
    "name": "MC TV",
    "group": "TR-DİĞER",
    "status": "ok",
-   "score": 96,
+   "score": 95,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -6926,16 +6916,6 @@
    "sources": 1
   },
   {
-   "id": "x-ndrtv",
-   "name": "NDR TV",
-   "group": "TR-DİĞER",
-   "status": "ok",
-   "score": 99,
-   "armored": false,
-   "ok_sources": 1,
-   "sources": 1
-  },
-  {
    "id": "x-neocineturk",
    "name": "NEOCINE TÜRK",
    "group": "TR-DİĞER",
@@ -6990,7 +6970,7 @@
    "name": "OSN YAHALA",
    "group": "TR-DİĞER",
    "status": "ok",
-   "score": 96,
+   "score": 100,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -7031,16 +7011,6 @@
    "group": "TR-DİĞER",
    "status": "ok",
    "score": 69,
-   "armored": false,
-   "ok_sources": 1,
-   "sources": 1
-  },
-  {
-   "id": "x-publicsenat",
-   "name": "PUBLIC-SÉNAT",
-   "group": "TR-DİĞER",
-   "status": "ok",
-   "score": 90,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -7150,7 +7120,7 @@
    "name": "SIM TV",
    "group": "TR-DİĞER",
    "status": "ok",
-   "score": 78,
+   "score": 80,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -7160,7 +7130,7 @@
    "name": "SON UMID TV",
    "group": "TR-DİĞER",
    "status": "ok",
-   "score": 93,
+   "score": 98,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -7196,6 +7166,16 @@
    "sources": 1
   },
   {
+   "id": "x-tarihtv",
+   "name": "TARIH TV",
+   "group": "TR-DİĞER",
+   "status": "ok",
+   "score": 94,
+   "armored": false,
+   "ok_sources": 1,
+   "sources": 1
+  },
+  {
    "id": "x-taskrutiz",
    "name": "TASKRÜT İZ",
    "group": "TR-DİĞER",
@@ -7210,7 +7190,7 @@
    "name": "TATLISES TV",
    "group": "TR-DİĞER",
    "status": "ok",
-   "score": 75,
+   "score": 78,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -7236,6 +7216,16 @@
    "sources": 1
   },
   {
+   "id": "x-toppop",
+   "name": "TOPPOP",
+   "group": "TR-DİĞER",
+   "status": "ok",
+   "score": 90,
+   "armored": false,
+   "ok_sources": 1,
+   "sources": 1
+  },
+  {
    "id": "x-trfunmaxturk1",
    "name": "TR FUNMAX TURK 1",
    "group": "TR-DİĞER",
@@ -7250,7 +7240,7 @@
    "name": "TR FUNMAX TURK 2",
    "group": "TR-DİĞER",
    "status": "ok",
-   "score": 69,
+   "score": 68,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -7410,7 +7400,7 @@
    "name": "VİYANA TV",
    "group": "TR-DİĞER",
    "status": "ok",
-   "score": 91,
+   "score": 96,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -7431,16 +7421,6 @@
    "group": "TR-DİĞER",
    "status": "ok",
    "score": 95,
-   "armored": false,
-   "ok_sources": 1,
-   "sources": 1
-  },
-  {
-   "id": "x-yoltv",
-   "name": "YOL TV",
-   "group": "TR-DİĞER",
-   "status": "ok",
-   "score": 98,
    "armored": false,
    "ok_sources": 1,
    "sources": 1
@@ -7507,9 +7487,10 @@
   }
  ],
  "top_sources": {
-  "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u": 251,
-  "https://raw.githubusercontent.com/omerdenizhan/IPTV-M3U/main/m3u/turkiye-iptv-org.m3u": 128,
-  "https://raw.githubusercontent.com/LaurenceBarness/turkce-iptv-listesi-2/main/242319.m3u": 115,
+  "https://raw.githubusercontent.com/YosemiteSam6/turkiye-iptv-m3u-m3u8/main/kanallar.m3u": 249,
+  "https://raw.githubusercontent.com/buharkentli009/turkije-iptv/main/Turkey-gecategoriseerd.m3u": 131,
+  "https://raw.githubusercontent.com/omerdenizhan/IPTV-M3U/main/m3u/turkiye-iptv-org.m3u": 126,
+  "https://raw.githubusercontent.com/LaurenceBarness/turkce-iptv-listesi-2/main/242319.m3u": 113,
   "https://raw.githubusercontent.com/iptvmate/iptvchannels/HEAD/iptvmate.net_206.m3u8": 107,
   "https://raw.githubusercontent.com/iptvmate/iptvchannels/HEAD/iptvmate.net_81.m3u8": 87,
   "https://raw.githubusercontent.com/iptvmate/iptvchannels/HEAD/iptvmate.net_79.m3u8": 79,
@@ -7518,23 +7499,22 @@
   "https://raw.githubusercontent.com/iptvmate/iptvchannels/HEAD/iptvmate.net_515.m3u8": 66,
   "https://raw.githubusercontent.com/raalbatros/iptv/HEAD/176.m3u": 65,
   "https://raw.githubusercontent.com/iptvmate/iptvchannels/HEAD/iptvmate.net_243.m3u8": 63,
-  "https://raw.githubusercontent.com/kodlama155-ctrl/tv/main/tr.m3u": 47,
+  "https://raw.githubusercontent.com/kodlama155-ctrl/tv/main/tr.m3u": 46,
   "https://raw.githubusercontent.com/kodlama155-ctrl/tv/main/turkuvaz_discovered.m3u": 45,
-  "https://raw.githubusercontent.com/hussobaba/tbrt_medya/HEAD/Huseyin_cvk_tv.m3u8": 45,
-  "https://raw.githubusercontent.com/iptvmate/iptvchannels/HEAD/iptvmate.net_245.m3u8": 45
+  "https://raw.githubusercontent.com/hussobaba/tbrt_medya/HEAD/Huseyin_cvk_tv.m3u8": 45
  },
  "dead_reasons": {
-  "http 403": 169,
-  "connect": 96,
-  "http 404": 23,
+  "http 403": 168,
+  "connect": 101,
+  "timeout": 37,
+  "http 404": 28,
   "variant http 403": 22,
-  "timeout": 21,
-  "not media": 10,
-  "http 429": 3,
-  "http 502": 2,
-  "variant http 404": 1,
-  "http 503": 1,
-  "ffprobe": 1,
-  "http 530": 1
+  "segment http 401": 5,
+  "segment http 404": 4,
+  "ffprobe": 4,
+  "http 502": 4,
+  "http 401": 2,
+  "segment http 403": 2,
+  "http 400": 2
  }
 }
